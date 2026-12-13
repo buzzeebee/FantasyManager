@@ -1,0 +1,4960 @@
+{
+ "league": {
+  "name": "Sample League (design preview)",
+  "season": 2026,
+  "week": 14,
+  "finalWeek": 17,
+  "size": 8
+ },
+ "myTeamId": 3,
+ "opponentTeamId": 8,
+ "teams": [
+  {
+   "id": 1,
+   "name": "Gridiron Ghosts",
+   "abbrev": "GG",
+   "logo": "",
+   "owner": "Dana Whitfield",
+   "wins": 7,
+   "losses": 6,
+   "ties": 0,
+   "pf": 1402.75,
+   "pa": 1438.1,
+   "pct": 0.538,
+   "streak": "L1",
+   "rank": 5
+  },
+  {
+   "id": 2,
+   "name": "Blitz Brigade",
+   "abbrev": "BB",
+   "logo": "",
+   "owner": "Marcus Hale",
+   "wins": 6,
+   "losses": 7,
+   "ties": 0,
+   "pf": 1464.67,
+   "pa": 1456.84,
+   "pct": 0.462,
+   "streak": "W1",
+   "rank": 6
+  },
+  {
+   "id": 3,
+   "name": "Red Zone Rascals",
+   "abbrev": "RZR",
+   "logo": "",
+   "owner": "Sam Rivera",
+   "wins": 7,
+   "losses": 6,
+   "ties": 0,
+   "pf": 1494.73,
+   "pa": 1395.48,
+   "pct": 0.538,
+   "streak": "L1",
+   "rank": 3
+  },
+  {
+   "id": 4,
+   "name": "Fourth and Long",
+   "abbrev": "FAL",
+   "logo": "",
+   "owner": "Priya Nair",
+   "wins": 8,
+   "losses": 5,
+   "ties": 0,
+   "pf": 1531.74,
+   "pa": 1445.76,
+   "pct": 0.615,
+   "streak": "W3",
+   "rank": 1
+  },
+  {
+   "id": 5,
+   "name": "Hail Mary Club",
+   "abbrev": "HMC",
+   "logo": "",
+   "owner": "Tom Okafor",
+   "wins": 4,
+   "losses": 9,
+   "ties": 0,
+   "pf": 1434.06,
+   "pa": 1499.66,
+   "pct": 0.308,
+   "streak": "W1",
+   "rank": 8
+  },
+  {
+   "id": 6,
+   "name": "Pocket Pass",
+   "abbrev": "PP",
+   "logo": "",
+   "owner": "Lena Brandt",
+   "wins": 5,
+   "losses": 8,
+   "ties": 0,
+   "pf": 1384.26,
+   "pa": 1533.04,
+   "pct": 0.385,
+   "streak": "L2",
+   "rank": 7
+  },
+  {
+   "id": 7,
+   "name": "Turf Burn",
+   "abbrev": "TB",
+   "logo": "",
+   "owner": "Eli Santos",
+   "wins": 7,
+   "losses": 6,
+   "ties": 0,
+   "pf": 1425.15,
+   "pa": 1425.75,
+   "pct": 0.538,
+   "streak": "W2",
+   "rank": 4
+  },
+  {
+   "id": 8,
+   "name": "Sunday Scaries",
+   "abbrev": "SS",
+   "logo": "",
+   "owner": "Jo Kimura",
+   "wins": 8,
+   "losses": 5,
+   "ties": 0,
+   "pf": 1458.17,
+   "pa": 1400.9,
+   "pct": 0.615,
+   "streak": "W1",
+   "rank": 2
+  }
+ ],
+ "schedule": [
+  {
+   "week": 1,
+   "winner": "AWAY",
+   "home": {
+    "teamId": 1,
+    "points": 75.84
+   },
+   "away": {
+    "teamId": 8,
+    "points": 101.27
+   }
+  },
+  {
+   "week": 1,
+   "winner": "HOME",
+   "home": {
+    "teamId": 2,
+    "points": 127.17
+   },
+   "away": {
+    "teamId": 7,
+    "points": 109.14
+   }
+  },
+  {
+   "week": 1,
+   "winner": "AWAY",
+   "home": {
+    "teamId": 3,
+    "points": 114.82
+   },
+   "away": {
+    "teamId": 6,
+    "points": 124.69
+   }
+  },
+  {
+   "week": 1,
+   "winner": "AWAY",
+   "home": {
+    "teamId": 4,
+    "points": 123.8
+   },
+   "away": {
+    "teamId": 5,
+    "points": 147.29
+   }
+  },
+  {
+   "week": 2,
+   "winner": "HOME",
+   "home": {
+    "teamId": 1,
+    "points": 110.69
+   },
+   "away": {
+    "teamId": 7,
+    "points": 102.21
+   }
+  },
+  {
+   "week": 2,
+   "winner": "HOME",
+   "home": {
+    "teamId": 8,
+    "points": 162.87
+   },
+   "away": {
+    "teamId": 6,
+    "points": 108.62
+   }
+  },
+  {
+   "week": 2,
+   "winner": "HOME",
+   "home": {
+    "teamId": 2,
+    "points": 113.59
+   },
+   "away": {
+    "teamId": 5,
+    "points": 109.39
+   }
+  },
+  {
+   "week": 2,
+   "winner": "HOME",
+   "home": {
+    "teamId": 3,
+    "points": 85.87
+   },
+   "away": {
+    "teamId": 4,
+    "points": 85.72
+   }
+  },
+  {
+   "week": 3,
+   "winner": "AWAY",
+   "home": {
+    "teamId": 1,
+    "points": 106.49
+   },
+   "away": {
+    "teamId": 6,
+    "points": 114.56
+   }
+  },
+  {
+   "week": 3,
+   "winner": "HOME",
+   "home": {
+    "teamId": 7,
+    "points": 103.05
+   },
+   "away": {
+    "teamId": 5,
+    "points": 96.82
+   }
+  },
+  {
+   "week": 3,
+   "winner": "AWAY",
+   "home": {
+    "teamId": 8,
+    "points": 64.15
+   },
+   "away": {
+    "teamId": 4,
+    "points": 110.21
+   }
+  },
+  {
+   "week": 3,
+   "winner": "AWAY",
+   "home": {
+    "teamId": 2,
+    "points": 89.51
+   },
+   "away": {
+    "teamId": 3,
+    "points": 95.92
+   }
+  },
+  {
+   "week": 4,
+   "winner": "HOME",
+   "home": {
+    "teamId": 1,
+    "points": 123.06
+   },
+   "away": {
+    "teamId": 5,
+    "points": 115.23
+   }
+  },
+  {
+   "week": 4,
+   "winner": "AWAY",
+   "home": {
+    "teamId": 6,
+    "points": 111.82
+   },
+   "away": {
+    "teamId": 4,
+    "points": 113.52
+   }
+  },
+  {
+   "week": 4,
+   "winner": "AWAY",
+   "home": {
+    "teamId": 7,
+    "points": 101.43
+   },
+   "away": {
+    "teamId": 3,
+    "points": 124.12
+   }
+  },
+  {
+   "week": 4,
+   "winner": "HOME",
+   "home": {
+    "teamId": 8,
+    "points": 127.84
+   },
+   "away": {
+    "teamId": 2,
+    "points": 110.49
+   }
+  },
+  {
+   "week": 5,
+   "winner": "HOME",
+   "home": {
+    "teamId": 1,
+    "points": 148.37
+   },
+   "away": {
+    "teamId": 4,
+    "points": 120.0
+   }
+  },
+  {
+   "week": 5,
+   "winner": "AWAY",
+   "home": {
+    "teamId": 5,
+    "points": 114.29
+   },
+   "away": {
+    "teamId": 3,
+    "points": 123.21
+   }
+  },
+  {
+   "week": 5,
+   "winner": "AWAY",
+   "home": {
+    "teamId": 6,
+    "points": 108.15
+   },
+   "away": {
+    "teamId": 2,
+    "points": 118.48
+   }
+  },
+  {
+   "week": 5,
+   "winner": "AWAY",
+   "home": {
+    "teamId": 7,
+    "points": 107.25
+   },
+   "away": {
+    "teamId": 8,
+    "points": 137.86
+   }
+  },
+  {
+   "week": 6,
+   "winner": "AWAY",
+   "home": {
+    "teamId": 1,
+    "points": 112.36
+   },
+   "away": {
+    "teamId": 3,
+    "points": 143.15
+   }
+  },
+  {
+   "week": 6,
+   "winner": "HOME",
+   "home": {
+    "teamId": 4,
+    "points": 139.92
+   },
+   "away": {
+    "teamId": 2,
+    "points": 129.93
+   }
+  },
+  {
+   "week": 6,
+   "winner": "AWAY",
+   "home": {
+    "teamId": 5,
+    "points": 126.8
+   },
+   "away": {
+    "teamId": 8,
+    "points": 130.8
+   }
+  },
+  {
+   "week": 6,
+   "winner": "AWAY",
+   "home": {
+    "teamId": 6,
+    "points": 100.06
+   },
+   "away": {
+    "teamId": 7,
+    "points": 121.39
+   }
+  },
+  {
+   "week": 7,
+   "winner": "HOME",
+   "home": {
+    "teamId": 1,
+    "points": 106.81
+   },
+   "away": {
+    "teamId": 2,
+    "points": 106.5
+   }
+  },
+  {
+   "week": 7,
+   "winner": "HOME",
+   "home": {
+    "teamId": 3,
+    "points": 146.02
+   },
+   "away": {
+    "teamId": 8,
+    "points": 102.72
+   }
+  },
+  {
+   "week": 7,
+   "winner": "AWAY",
+   "home": {
+    "teamId": 4,
+    "points": 133.33
+   },
+   "away": {
+    "teamId": 7,
+    "points": 143.5
+   }
+  },
+  {
+   "week": 7,
+   "winner": "HOME",
+   "home": {
+    "teamId": 5,
+    "points": 117.15
+   },
+   "away": {
+    "teamId": 6,
+    "points": 88.3
+   }
+  },
+  {
+   "week": 8,
+   "winner": "HOME",
+   "home": {
+    "teamId": 1,
+    "points": 114.58
+   },
+   "away": {
+    "teamId": 8,
+    "points": 83.37
+   }
+  },
+  {
+   "week": 8,
+   "winner": "AWAY",
+   "home": {
+    "teamId": 2,
+    "points": 97.29
+   },
+   "away": {
+    "teamId": 7,
+    "points": 112.54
+   }
+  },
+  {
+   "week": 8,
+   "winner": "AWAY",
+   "home": {
+    "teamId": 3,
+    "points": 104.61
+   },
+   "away": {
+    "teamId": 6,
+    "points": 105.17
+   }
+  },
+  {
+   "week": 8,
+   "winner": "HOME",
+   "home": {
+    "teamId": 4,
+    "points": 124.93
+   },
+   "away": {
+    "teamId": 5,
+    "points": 86.58
+   }
+  },
+  {
+   "week": 9,
+   "winner": "AWAY",
+   "home": {
+    "teamId": 1,
+    "points": 93.0
+   },
+   "away": {
+    "teamId": 7,
+    "points": 110.45
+   }
+  },
+  {
+   "week": 9,
+   "winner": "HOME",
+   "home": {
+    "teamId": 8,
+    "points": 105.53
+   },
+   "away": {
+    "teamId": 6,
+    "points": 91.64
+   }
+  },
+  {
+   "week": 9,
+   "winner": "HOME",
+   "home": {
+    "teamId": 2,
+    "points": 137.4
+   },
+   "away": {
+    "teamId": 5,
+    "points": 95.86
+   }
+  },
+  {
+   "week": 9,
+   "winner": "AWAY",
+   "home": {
+    "teamId": 3,
+    "points": 82.05
+   },
+   "away": {
+    "teamId": 4,
+    "points": 98.25
+   }
+  },
+  {
+   "week": 10,
+   "winner": "HOME",
+   "home": {
+    "teamId": 1,
+    "points": 139.28
+   },
+   "away": {
+    "teamId": 6,
+    "points": 114.77
+   }
+  },
+  {
+   "week": 10,
+   "winner": "HOME",
+   "home": {
+    "teamId": 7,
+    "points": 120.42
+   },
+   "away": {
+    "teamId": 5,
+    "points": 84.91
+   }
+  },
+  {
+   "week": 10,
+   "winner": "HOME",
+   "home": {
+    "teamId": 8,
+    "points": 136.85
+   },
+   "away": {
+    "teamId": 4,
+    "points": 104.96
+   }
+  },
+  {
+   "week": 10,
+   "winner": "HOME",
+   "home": {
+    "teamId": 2,
+    "points": 116.53
+   },
+   "away": {
+    "teamId": 3,
+    "points": 114.68
+   }
+  },
+  {
+   "week": 11,
+   "winner": "HOME",
+   "home": {
+    "teamId": 1,
+    "points": 82.31
+   },
+   "away": {
+    "teamId": 5,
+    "points": 77.41
+   }
+  },
+  {
+   "week": 11,
+   "winner": "AWAY",
+   "home": {
+    "teamId": 6,
+    "points": 97.91
+   },
+   "away": {
+    "teamId": 4,
+    "points": 125.8
+   }
+  },
+  {
+   "week": 11,
+   "winner": "HOME",
+   "home": {
+    "teamId": 7,
+    "points": 115.33
+   },
+   "away": {
+    "teamId": 3,
+    "points": 113.1
+   }
+  },
+  {
+   "week": 11,
+   "winner": "AWAY",
+   "home": {
+    "teamId": 8,
+    "points": 98.78
+   },
+   "away": {
+    "teamId": 2,
+    "points": 109.35
+   }
+  },
+  {
+   "week": 12,
+   "winner": "AWAY",
+   "home": {
+    "teamId": 1,
+    "points": 110.28
+   },
+   "away": {
+    "teamId": 4,
+    "points": 131.82
+   }
+  },
+  {
+   "week": 12,
+   "winner": "HOME",
+   "home": {
+    "teamId": 5,
+    "points": 149.8
+   },
+   "away": {
+    "teamId": 3,
+    "points": 129.82
+   }
+  },
+  {
+   "week": 12,
+   "winner": "HOME",
+   "home": {
+    "teamId": 6,
+    "points": 118.33
+   },
+   "away": {
+    "teamId": 2,
+    "points": 107.27
+   }
+  },
+  {
+   "week": 12,
+   "winner": "AWAY",
+   "home": {
+    "teamId": 7,
+    "points": 82.61
+   },
+   "away": {
+    "teamId": 8,
+    "points": 107.16
+   }
+  },
+  {
+   "week": 13,
+   "winner": "AWAY",
+   "home": {
+    "teamId": 1,
+    "points": 79.68
+   },
+   "away": {
+    "teamId": 3,
+    "points": 117.36
+   }
+  },
+  {
+   "week": 13,
+   "winner": "HOME",
+   "home": {
+    "teamId": 4,
+    "points": 119.48
+   },
+   "away": {
+    "teamId": 2,
+    "points": 101.16
+   }
+  },
+  {
+   "week": 13,
+   "winner": "HOME",
+   "home": {
+    "teamId": 5,
+    "points": 112.53
+   },
+   "away": {
+    "teamId": 8,
+    "points": 98.97
+   }
+  },
+  {
+   "week": 13,
+   "winner": "HOME",
+   "home": {
+    "teamId": 6,
+    "points": 100.24
+   },
+   "away": {
+    "teamId": 7,
+    "points": 95.83
+   }
+  },
+  {
+   "week": 14,
+   "winner": "UNDECIDED",
+   "home": {
+    "teamId": 1,
+    "points": 0.0
+   },
+   "away": {
+    "teamId": 2,
+    "points": 0.0
+   }
+  },
+  {
+   "week": 14,
+   "winner": "UNDECIDED",
+   "home": {
+    "teamId": 3,
+    "points": 0.0
+   },
+   "away": {
+    "teamId": 8,
+    "points": 0.0
+   }
+  },
+  {
+   "week": 14,
+   "winner": "UNDECIDED",
+   "home": {
+    "teamId": 4,
+    "points": 0.0
+   },
+   "away": {
+    "teamId": 7,
+    "points": 0.0
+   }
+  },
+  {
+   "week": 14,
+   "winner": "UNDECIDED",
+   "home": {
+    "teamId": 5,
+    "points": 0.0
+   },
+   "away": {
+    "teamId": 6,
+    "points": 0.0
+   }
+  }
+ ],
+ "roster": [
+  {
+   "id": 9000001,
+   "name": "Tyrell Ibarra",
+   "pos": "QB",
+   "team": "NE",
+   "proTeamId": 22,
+   "jersey": "80",
+   "injury": "ACTIVE",
+   "slot": "QB",
+   "projected": 18.4,
+   "actual": null,
+   "owned": 38.9,
+   "started": 32.8,
+   "ownedChange": 1.03,
+   "adp": 144.6,
+   "posRank": 32,
+   "overallRank": 75,
+   "opp": {
+    "abbr": "DET",
+    "home": false,
+    "date": 1797181200000
+   },
+   "bye": false,
+   "onTeamId": 0,
+   "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/9000001.png",
+   "outlook": "Sample outlook text for design preview only."
+  },
+  {
+   "id": 9000002,
+   "name": "Omar Boone",
+   "pos": "RB",
+   "team": "LAR",
+   "proTeamId": 19,
+   "jersey": "60",
+   "injury": "ACTIVE",
+   "slot": "RB",
+   "projected": 12.7,
+   "actual": null,
+   "owned": 84.1,
+   "started": 94.4,
+   "ownedChange": 0.29,
+   "adp": 76.1,
+   "posRank": 6,
+   "overallRank": 240,
+   "opp": {
+    "abbr": "TB",
+    "home": false,
+    "date": 1797181200000
+   },
+   "bye": false,
+   "onTeamId": 0,
+   "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/9000002.png",
+   "outlook": "Sample outlook text for design preview only."
+  },
+  {
+   "id": 9000003,
+   "name": "Omar Briggs",
+   "pos": "RB",
+   "team": "LAR",
+   "proTeamId": 19,
+   "jersey": "65",
+   "injury": "ACTIVE",
+   "slot": "RB",
+   "projected": 17.3,
+   "actual": null,
+   "owned": 52.2,
+   "started": 27.8,
+   "ownedChange": 2.67,
+   "adp": 57.9,
+   "posRank": 38,
+   "overallRank": 24,
+   "opp": {
+    "abbr": "TB",
+    "home": false,
+    "date": 1797181200000
+   },
+   "bye": false,
+   "onTeamId": 0,
+   "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/9000003.png",
+   "outlook": "Sample outlook text for design preview only."
+  },
+  {
+   "id": 9000004,
+   "name": "Reggie Vance",
+   "pos": "WR",
+   "team": "DEN",
+   "proTeamId": 10,
+   "jersey": "47",
+   "injury": "QUESTIONABLE",
+   "slot": "WR",
+   "projected": 12.1,
+   "actual": null,
+   "owned": 43.5,
+   "started": 79.7,
+   "ownedChange": 0.05,
+   "adp": 179.6,
+   "posRank": 24,
+   "overallRank": 60,
+   "opp": {
+    "abbr": "WSH",
+    "home": false,
+    "date": 1797181200000
+   },
+   "bye": false,
+   "onTeamId": 0,
+   "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/9000004.png",
+   "outlook": "Sample outlook text for design preview only."
+  },
+  {
+   "id": 9000005,
+   "name": "Rashad Carver",
+   "pos": "WR",
+   "team": "WSH",
+   "proTeamId": 32,
+   "jersey": "21",
+   "injury": "ACTIVE",
+   "slot": "WR",
+   "projected": 17.7,
+   "actual": null,
+   "owned": 63.8,
+   "started": 35.7,
+   "ownedChange": -2.16,
+   "adp": 81.9,
+   "posRank": 21,
+   "overallRank": 31,
+   "opp": {
+    "abbr": "DEN",
+    "home": true,
+    "date": 1797181200000
+   },
+   "bye": false,
+   "onTeamId": 0,
+   "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/9000005.png",
+   "outlook": "Sample outlook text for design preview only."
+  },
+  {
+   "id": 9000006,
+   "name": "Darnell Kessler",
+   "pos": "TE",
+   "team": "ARI",
+   "proTeamId": 1,
+   "jersey": "51",
+   "injury": "ACTIVE",
+   "slot": "TE",
+   "projected": 8.1,
+   "actual": null,
+   "owned": 42.7,
+   "started": 88.7,
+   "ownedChange": 1.28,
+   "adp": 182.3,
+   "posRank": 19,
+   "overallRank": 65,
+   "opp": {
+    "abbr": "BAL",
+    "home": true,
+    "date": 1797181200000
+   },
+   "bye": false,
+   "onTeamId": 0,
+   "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/9000006.png",
+   "outlook": "Sample outlook text for design preview only."
+  },
+  {
+   "id": 9000007,
+   "name": "Rashad Odell",
+   "pos": "RB",
+   "team": "PHI",
+   "proTeamId": 26,
+   "jersey": "10",
+   "injury": "ACTIVE",
+   "slot": "FLEX",
+   "projected": null,
+   "actual": null,
+   "owned": 58.1,
+   "started": 46.4,
+   "ownedChange": -1.35,
+   "adp": 28.7,
+   "posRank": 7,
+   "overallRank": 14,
+   "opp": null,
+   "bye": true,
+   "onTeamId": 0,
+   "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/9000007.png",
+   "outlook": "Sample outlook text for design preview only."
+  },
+  {
+   "id": -9016008,
+   "name": "Rams D/ST",
+   "pos": "D/ST",
+   "team": "LAR",
+   "proTeamId": 19,
+   "jersey": "82",
+   "injury": "ACTIVE",
+   "slot": "D/ST",
+   "projected": 9.8,
+   "actual": null,
+   "owned": 52.0,
+   "started": 53.4,
+   "ownedChange": -1.86,
+   "adp": 87.2,
+   "posRank": 28,
+   "overallRank": 227,
+   "opp": {
+    "abbr": "TB",
+    "home": false,
+    "date": 1797181200000
+   },
+   "bye": false,
+   "onTeamId": 0,
+   "headshot": "https://a.espncdn.com/i/teamlogos/nfl/500/lar.png",
+   "outlook": "Sample outlook text for design preview only."
+  },
+  {
+   "id": 9000009,
+   "name": "Silas Mercer",
+   "pos": "K",
+   "team": "PHI",
+   "proTeamId": 26,
+   "jersey": "27",
+   "injury": "",
+   "slot": "K",
+   "projected": null,
+   "actual": null,
+   "owned": 81.1,
+   "started": 14.2,
+   "ownedChange": 1.39,
+   "adp": 101.2,
+   "posRank": 9,
+   "overallRank": 165,
+   "opp": null,
+   "bye": true,
+   "onTeamId": 0,
+   "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/9000009.png",
+   "outlook": "Sample outlook text for design preview only."
+  },
+  {
+   "id": 9000010,
+   "name": "Marcus Mercer",
+   "pos": "QB",
+   "team": "WSH",
+   "proTeamId": 32,
+   "jersey": "17",
+   "injury": "ACTIVE",
+   "slot": "BENCH",
+   "projected": 17.8,
+   "actual": null,
+   "owned": 45.9,
+   "started": 45.3,
+   "ownedChange": -1.31,
+   "adp": 66.0,
+   "posRank": 17,
+   "overallRank": 104,
+   "opp": {
+    "abbr": "DEN",
+    "home": true,
+    "date": 1797181200000
+   },
+   "bye": false,
+   "onTeamId": 0,
+   "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/9000010.png",
+   "outlook": "Sample outlook text for design preview only."
+  },
+  {
+   "id": 9000011,
+   "name": "Quinn Mercer",
+   "pos": "RB",
+   "team": "MIA",
+   "proTeamId": 20,
+   "jersey": "86",
+   "injury": "ACTIVE",
+   "slot": "BENCH",
+   "projected": 11.1,
+   "actual": null,
+   "owned": 45.3,
+   "started": 27.7,
+   "ownedChange": 2.44,
+   "adp": 109.5,
+   "posRank": 15,
+   "overallRank": 116,
+   "opp": {
+    "abbr": "NYJ",
+    "home": true,
+    "date": 1797181200000
+   },
+   "bye": false,
+   "onTeamId": 0,
+   "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/9000011.png",
+   "outlook": "Sample outlook text for design preview only."
+  },
+  {
+   "id": 9000012,
+   "name": "Nate Penn",
+   "pos": "WR",
+   "team": "SEA",
+   "proTeamId": 29,
+   "jersey": "71",
+   "injury": "ACTIVE",
+   "slot": "BENCH",
+   "projected": null,
+   "actual": null,
+   "owned": 47.3,
+   "started": 17.7,
+   "ownedChange": -0.95,
+   "adp": 36.4,
+   "posRank": 16,
+   "overallRank": 95,
+   "opp": null,
+   "bye": true,
+   "onTeamId": 0,
+   "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/9000012.png",
+   "outlook": "Sample outlook text for design preview only."
+  },
+  {
+   "id": 9000013,
+   "name": "Jalen Lindqvist",
+   "pos": "WR",
+   "team": "HOU",
+   "proTeamId": 13,
+   "jersey": "50",
+   "injury": "ACTIVE",
+   "slot": "BENCH",
+   "projected": 14.5,
+   "actual": null,
+   "owned": 61.5,
+   "started": 54.6,
+   "ownedChange": -0.74,
+   "adp": 80.9,
+   "posRank": 4,
+   "overallRank": 128,
+   "opp": {
+    "abbr": "GB",
+    "home": false,
+    "date": 1797181200000
+   },
+   "bye": false,
+   "onTeamId": 0,
+   "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/9000013.png",
+   "outlook": "Sample outlook text for design preview only."
+  },
+  {
+   "id": 9000014,
+   "name": "Caleb Haskell",
+   "pos": "TE",
+   "team": "NYG",
+   "proTeamId": 24,
+   "jersey": "68",
+   "injury": "ACTIVE",
+   "slot": "BENCH",
+   "projected": 2.5,
+   "actual": null,
+   "owned": 48.8,
+   "started": 33.0,
+   "ownedChange": -1.51,
+   "adp": 92.0,
+   "posRank": 29,
+   "overallRank": 111,
+   "opp": {
+    "abbr": "MIN",
+    "home": true,
+    "date": 1797181200000
+   },
+   "bye": false,
+   "onTeamId": 0,
+   "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/9000014.png",
+   "outlook": "Sample outlook text for design preview only."
+  },
+  {
+   "id": 9000015,
+   "name": "Caleb Holloway",
+   "pos": "RB",
+   "team": "ATL",
+   "proTeamId": 2,
+   "jersey": "55",
+   "injury": "ACTIVE",
+   "slot": "BENCH",
+   "projected": 7.2,
+   "actual": null,
+   "owned": 80.4,
+   "started": 86.1,
+   "ownedChange": -0.16,
+   "adp": 125.7,
+   "posRank": 1,
+   "overallRank": 19,
+   "opp": {
+    "abbr": "PIT",
+    "home": false,
+    "date": 1797181200000
+   },
+   "bye": false,
+   "onTeamId": 0,
+   "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/9000015.png",
+   "outlook": "Sample outlook text for design preview only."
+  },
+  {
+   "id": 9000016,
+   "name": "Reggie Boone",
+   "pos": "WR",
+   "team": "PHI",
+   "proTeamId": 26,
+   "jersey": "58",
+   "injury": "OUT",
+   "slot": "IR",
+   "projected": null,
+   "actual": null,
+   "owned": 50.9,
+   "started": 19.3,
+   "ownedChange": -2.07,
+   "adp": 114.0,
+   "posRank": 7,
+   "overallRank": 242,
+   "opp": null,
+   "bye": true,
+   "onTeamId": 0,
+   "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/9000016.png",
+   "outlook": "Sample outlook text for design preview only."
+  }
+ ],
+ "opponentRoster": [
+  {
+   "id": 9000017,
+   "name": "Devon Mercer",
+   "pos": "QB",
+   "team": "TB",
+   "proTeamId": 30,
+   "jersey": "6",
+   "injury": "ACTIVE",
+   "slot": "QB",
+   "projected": 21.1,
+   "actual": null,
+   "owned": 71.4,
+   "started": 13.2,
+   "ownedChange": 1.29,
+   "adp": 193.2,
+   "posRank": 17,
+   "overallRank": 136,
+   "opp": {
+    "abbr": "LAR",
+    "home": true,
+    "date": 1797181200000
+   },
+   "bye": false,
+   "onTeamId": 0,
+   "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/9000017.png",
+   "outlook": "Sample outlook text for design preview only."
+  },
+  {
+   "id": 9000018,
+   "name": "Trey Briggs",
+   "pos": "RB",
+   "team": "CLE",
+   "proTeamId": 8,
+   "jersey": "39",
+   "injury": "ACTIVE",
+   "slot": "RB",
+   "projected": 13.0,
+   "actual": null,
+   "owned": 68.6,
+   "started": 59.5,
+   "ownedChange": -0.67,
+   "adp": 60.2,
+   "posRank": 39,
+   "overallRank": 1,
+   "opp": {
+    "abbr": "KC",
+    "home": true,
+    "date": 1797181200000
+   },
+   "bye": false,
+   "onTeamId": 0,
+   "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/9000018.png",
+   "outlook": "Sample outlook text for design preview only."
+  },
+  {
+   "id": 9000019,
+   "name": "Omar Vance",
+   "pos": "RB",
+   "team": "MIA",
+   "proTeamId": 20,
+   "jersey": "41",
+   "injury": "",
+   "slot": "RB",
+   "projected": 7.9,
+   "actual": null,
+   "owned": 65.4,
+   "started": 30.0,
+   "ownedChange": -1.52,
+   "adp": 192.9,
+   "posRank": 20,
+   "overallRank": 15,
+   "opp": {
+    "abbr": "NYJ",
+    "home": true,
+    "date": 1797181200000
+   },
+   "bye": false,
+   "onTeamId": 0,
+   "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/9000019.png",
+   "outlook": "Sample outlook text for design preview only."
+  },
+  {
+   "id": 9000020,
+   "name": "Micah Navarro",
+   "pos": "WR",
+   "team": "ATL",
+   "proTeamId": 2,
+   "jersey": "87",
+   "injury": "QUESTIONABLE",
+   "slot": "WR",
+   "projected": 6.5,
+   "actual": null,
+   "owned": 76.4,
+   "started": 16.9,
+   "ownedChange": -1.63,
+   "adp": 96.4,
+   "posRank": 24,
+   "overallRank": 59,
+   "opp": {
+    "abbr": "PIT",
+    "home": false,
+    "date": 1797181200000
+   },
+   "bye": false,
+   "onTeamId": 0,
+   "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/9000020.png",
+   "outlook": "Sample outlook text for design preview only."
+  },
+  {
+   "id": 9000021,
+   "name": "Nate Tolliver",
+   "pos": "WR",
+   "team": "NE",
+   "proTeamId": 22,
+   "jersey": "88",
+   "injury": "ACTIVE",
+   "slot": "WR",
+   "projected": 12.6,
+   "actual": null,
+   "owned": 53.7,
+   "started": 81.8,
+   "ownedChange": -2.6,
+   "adp": 109.2,
+   "posRank": 13,
+   "overallRank": 80,
+   "opp": {
+    "abbr": "DET",
+    "home": false,
+    "date": 1797181200000
+   },
+   "bye": false,
+   "onTeamId": 0,
+   "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/9000021.png",
+   "outlook": "Sample outlook text for design preview only."
+  },
+  {
+   "id": 9000022,
+   "name": "Isaiah Boone",
+   "pos": "TE",
+   "team": "HOU",
+   "proTeamId": 13,
+   "jersey": "29",
+   "injury": "ACTIVE",
+   "slot": "TE",
+   "projected": 8.3,
+   "actual": null,
+   "owned": 52.0,
+   "started": 85.6,
+   "ownedChange": -2.35,
+   "adp": 132.2,
+   "posRank": 40,
+   "overallRank": 48,
+   "opp": {
+    "abbr": "GB",
+    "home": false,
+    "date": 1797181200000
+   },
+   "bye": false,
+   "onTeamId": 0,
+   "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/9000022.png",
+   "outlook": "Sample outlook text for design preview only."
+  },
+  {
+   "id": 9000023,
+   "name": "Nate Holloway",
+   "pos": "RB",
+   "team": "WSH",
+   "proTeamId": 32,
+   "jersey": "77",
+   "injury": "ACTIVE",
+   "slot": "FLEX",
+   "projected": 15.4,
+   "actual": null,
+   "owned": 48.6,
+   "started": 92.8,
+   "ownedChange": -2.15,
+   "adp": 29.3,
+   "posRank": 4,
+   "overallRank": 48,
+   "opp": {
+    "abbr": "DEN",
+    "home": true,
+    "date": 1797181200000
+   },
+   "bye": false,
+   "onTeamId": 0,
+   "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/9000023.png",
+   "outlook": "Sample outlook text for design preview only."
+  },
+  {
+   "id": -9016024,
+   "name": "Vikings D/ST",
+   "pos": "D/ST",
+   "team": "MIN",
+   "proTeamId": 21,
+   "jersey": "94",
+   "injury": "ACTIVE",
+   "slot": "D/ST",
+   "projected": 10.2,
+   "actual": null,
+   "owned": 42.2,
+   "started": 16.7,
+   "ownedChange": -2.01,
+   "adp": 54.3,
+   "posRank": 34,
+   "overallRank": 192,
+   "opp": {
+    "abbr": "NYG",
+    "home": false,
+    "date": 1797181200000
+   },
+   "bye": false,
+   "onTeamId": 0,
+   "headshot": "https://a.espncdn.com/i/teamlogos/nfl/500/min.png",
+   "outlook": "Sample outlook text for design preview only."
+  },
+  {
+   "id": 9000025,
+   "name": "Rashad Tolliver",
+   "pos": "K",
+   "team": "MIA",
+   "proTeamId": 20,
+   "jersey": "43",
+   "injury": "ACTIVE",
+   "slot": "K",
+   "projected": 6.2,
+   "actual": null,
+   "owned": 40.0,
+   "started": 16.9,
+   "ownedChange": -0.48,
+   "adp": 179.3,
+   "posRank": 36,
+   "overallRank": 247,
+   "opp": {
+    "abbr": "NYJ",
+    "home": true,
+    "date": 1797181200000
+   },
+   "bye": false,
+   "onTeamId": 0,
+   "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/9000025.png",
+   "outlook": "Sample outlook text for design preview only."
+  },
+  {
+   "id": 9000026,
+   "name": "Cole Ibarra",
+   "pos": "QB",
+   "team": "NYJ",
+   "proTeamId": 25,
+   "jersey": "56",
+   "injury": "ACTIVE",
+   "slot": "BENCH",
+   "projected": 19.7,
+   "actual": null,
+   "owned": 40.6,
+   "started": 69.9,
+   "ownedChange": -1.83,
+   "adp": 117.5,
+   "posRank": 29,
+   "overallRank": 50,
+   "opp": {
+    "abbr": "MIA",
+    "home": false,
+    "date": 1797181200000
+   },
+   "bye": false,
+   "onTeamId": 0,
+   "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/9000026.png",
+   "outlook": "Sample outlook text for design preview only."
+  },
+  {
+   "id": 9000027,
+   "name": "Isaiah Abbott",
+   "pos": "RB",
+   "team": "TEN",
+   "proTeamId": 31,
+   "jersey": "6",
+   "injury": "ACTIVE",
+   "slot": "BENCH",
+   "projected": 9.8,
+   "actual": null,
+   "owned": 86.4,
+   "started": 15.3,
+   "ownedChange": -1.83,
+   "adp": 31.3,
+   "posRank": 39,
+   "overallRank": 87,
+   "opp": {
+    "abbr": "JAX",
+    "home": true,
+    "date": 1797181200000
+   },
+   "bye": false,
+   "onTeamId": 0,
+   "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/9000027.png",
+   "outlook": "Sample outlook text for design preview only."
+  },
+  {
+   "id": 9000028,
+   "name": "Victor Holloway",
+   "pos": "WR",
+   "team": "NE",
+   "proTeamId": 22,
+   "jersey": "34",
+   "injury": "ACTIVE",
+   "slot": "BENCH",
+   "projected": 16.1,
+   "actual": null,
+   "owned": 82.8,
+   "started": 68.6,
+   "ownedChange": 2.55,
+   "adp": 73.5,
+   "posRank": 39,
+   "overallRank": 235,
+   "opp": {
+    "abbr": "DET",
+    "home": false,
+    "date": 1797181200000
+   },
+   "bye": false,
+   "onTeamId": 0,
+   "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/9000028.png",
+   "outlook": "Sample outlook text for design preview only."
+  },
+  {
+   "id": 9000029,
+   "name": "Jalen Delacroix",
+   "pos": "WR",
+   "team": "CAR",
+   "proTeamId": 5,
+   "jersey": "14",
+   "injury": "ACTIVE",
+   "slot": "BENCH",
+   "projected": 3.1,
+   "actual": null,
+   "owned": 96.1,
+   "started": 42.9,
+   "ownedChange": -1.49,
+   "adp": 97.4,
+   "posRank": 32,
+   "overallRank": 34,
+   "opp": null,
+   "bye": false,
+   "onTeamId": 0,
+   "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/9000029.png",
+   "outlook": "Sample outlook text for design preview only."
+  },
+  {
+   "id": 9000030,
+   "name": "Jalen Ibarra",
+   "pos": "TE",
+   "team": "GB",
+   "proTeamId": 12,
+   "jersey": "89",
+   "injury": "ACTIVE",
+   "slot": "BENCH",
+   "projected": 9.6,
+   "actual": null,
+   "owned": 84.5,
+   "started": 61.6,
+   "ownedChange": -1.03,
+   "adp": 77.5,
+   "posRank": 24,
+   "overallRank": 201,
+   "opp": {
+    "abbr": "HOU",
+    "home": true,
+    "date": 1797181200000
+   },
+   "bye": false,
+   "onTeamId": 0,
+   "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/9000030.png",
+   "outlook": "Sample outlook text for design preview only."
+  },
+  {
+   "id": 9000031,
+   "name": "Reggie Marsh",
+   "pos": "RB",
+   "team": "CHI",
+   "proTeamId": 6,
+   "jersey": "51",
+   "injury": "ACTIVE",
+   "slot": "BENCH",
+   "projected": 13.1,
+   "actual": null,
+   "owned": 39.1,
+   "started": 12.9,
+   "ownedChange": 0.32,
+   "adp": 78.6,
+   "posRank": 28,
+   "overallRank": 227,
+   "opp": {
+    "abbr": "LV",
+    "home": true,
+    "date": 1797181200000
+   },
+   "bye": false,
+   "onTeamId": 0,
+   "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/9000031.png",
+   "outlook": "Sample outlook text for design preview only."
+  },
+  {
+   "id": 9000032,
+   "name": "Devon Vance",
+   "pos": "WR",
+   "team": "CIN",
+   "proTeamId": 7,
+   "jersey": "80",
+   "injury": "OUT",
+   "slot": "IR",
+   "projected": 10.0,
+   "actual": null,
+   "owned": 40.4,
+   "started": 18.2,
+   "ownedChange": -0.01,
+   "adp": 147.8,
+   "posRank": 29,
+   "overallRank": 45,
+   "opp": {
+    "abbr": "LAC",
+    "home": false,
+    "date": 1797181200000
+   },
+   "bye": false,
+   "onTeamId": 0,
+   "headshot": "https://a.espncdn.com/i/headshots/nfl/players/full/9000032.png",
+   "outlook": "Sample outlook text for design preview only."
+  }
+ ],
+ "proTeams": {
+  "ARI": {
+   "name": "Cardinals",
+   "location": "Arizona",
+   "bye": 10,
+   "games": [
+    {
+     "week": 1,
+     "opp": "NE",
+     "home": true,
+     "date": 1789318800000
+    },
+    {
+     "week": 2,
+     "opp": "HOU",
+     "home": true,
+     "date": 1789923600000
+    },
+    {
+     "week": 3,
+     "opp": "CLE",
+     "home": false,
+     "date": 1790528400000
+    },
+    {
+     "week": 4,
+     "opp": "NYJ",
+     "home": true,
+     "date": 1791133200000
+    },
+    {
+     "week": 5,
+     "opp": "CHI",
+     "home": false,
+     "date": 1791738000000
+    },
+    {
+     "week": 6,
+     "opp": "SF",
+     "home": true,
+     "date": 1792342800000
+    },
+    {
+     "week": 7,
+     "opp": "MIN",
+     "home": false,
+     "date": 1792947600000
+    },
+    {
+     "week": 8,
+     "opp": "DEN",
+     "home": false,
+     "date": 1793552400000
+    },
+    {
+     "week": 9,
+     "opp": "NE",
+     "home": true,
+     "date": 1794157200000
+    },
+    {
+     "week": 11,
+     "opp": "TEN",
+     "home": true,
+     "date": 1795366800000
+    },
+    {
+     "week": 12,
+     "opp": "LAR",
+     "home": false,
+     "date": 1795971600000
+    },
+    {
+     "week": 13,
+     "opp": "JAX",
+     "home": true,
+     "date": 1796576400000
+    },
+    {
+     "week": 14,
+     "opp": "BAL",
+     "home": true,
+     "date": 1797181200000
+    },
+    {
+     "week": 15,
+     "opp": "HOU",
+     "home": false,
+     "date": 1797786000000
+    },
+    {
+     "week": 16,
+     "opp": "TEN",
+     "home": true,
+     "date": 1798390800000
+    },
+    {
+     "week": 17,
+     "opp": "GB",
+     "home": true,
+     "date": 1798995600000
+    }
+   ]
+  },
+  "ATL": {
+   "name": "Falcons",
+   "location": "Atlanta",
+   "bye": 7,
+   "games": [
+    {
+     "week": 1,
+     "opp": "LV",
+     "home": true,
+     "date": 1789318800000
+    },
+    {
+     "week": 2,
+     "opp": "WSH",
+     "home": true,
+     "date": 1789923600000
+    },
+    {
+     "week": 3,
+     "opp": "DEN",
+     "home": false,
+     "date": 1790528400000
+    },
+    {
+     "week": 4,
+     "opp": "PIT",
+     "home": true,
+     "date": 1791133200000
+    },
+    {
+     "week": 5,
+     "opp": "DAL",
+     "home": false,
+     "date": 1791738000000
+    },
+    {
+     "week": 6,
+     "opp": "PHI",
+     "home": true,
+     "date": 1792342800000
+    },
+    {
+     "week": 8,
+     "opp": "CAR",
+     "home": false,
+     "date": 1793552400000
+    },
+    {
+     "week": 9,
+     "opp": "IND",
+     "home": true,
+     "date": 1794157200000
+    },
+    {
+     "week": 10,
+     "opp": "NYJ",
+     "home": false,
+     "date": 1794762000000
+    },
+    {
+     "week": 11,
+     "opp": "HOU",
+     "home": false,
+     "date": 1795366800000
+    },
+    {
+     "week": 12,
+     "opp": "DET",
+     "home": false,
+     "date": 1795971600000
+    },
+    {
+     "week": 13,
+     "opp": "NYG",
+     "home": false,
+     "date": 1796576400000
+    },
+    {
+     "week": 14,
+     "opp": "PIT",
+     "home": false,
+     "date": 1797181200000
+    },
+    {
+     "week": 15,
+     "opp": "JAX",
+     "home": false,
+     "date": 1797786000000
+    },
+    {
+     "week": 16,
+     "opp": "PHI",
+     "home": false,
+     "date": 1798390800000
+    },
+    {
+     "week": 17,
+     "opp": "LV",
+     "home": true,
+     "date": 1798995600000
+    }
+   ]
+  },
+  "BAL": {
+   "name": "Ravens",
+   "location": "Baltimore",
+   "bye": 11,
+   "games": [
+    {
+     "week": 1,
+     "opp": "LAC",
+     "home": false,
+     "date": 1789318800000
+    },
+    {
+     "week": 2,
+     "opp": "LAR",
+     "home": false,
+     "date": 1789923600000
+    },
+    {
+     "week": 3,
+     "opp": "PIT",
+     "home": false,
+     "date": 1790528400000
+    },
+    {
+     "week": 4,
+     "opp": "KC",
+     "home": true,
+     "date": 1791133200000
+    },
+    {
+     "week": 5,
+     "opp": "LAR",
+     "home": false,
+     "date": 1791738000000
+    },
+    {
+     "week": 6,
+     "opp": "DAL",
+     "home": false,
+     "date": 1792342800000
+    },
+    {
+     "week": 7,
+     "opp": "IND",
+     "home": false,
+     "date": 1792947600000
+    },
+    {
+     "week": 8,
+     "opp": "KC",
+     "home": false,
+     "date": 1793552400000
+    },
+    {
+     "week": 9,
+     "opp": "CLE",
+     "home": false,
+     "date": 1794157200000
+    },
+    {
+     "week": 10,
+     "opp": "HOU",
+     "home": true,
+     "date": 1794762000000
+    },
+    {
+     "week": 12,
+     "opp": "HOU",
+     "home": false,
+     "date": 1795971600000
+    },
+    {
+     "week": 13,
+     "opp": "GB",
+     "home": true,
+     "date": 1796576400000
+    },
+    {
+     "week": 14,
+     "opp": "ARI",
+     "home": false,
+     "date": 1797181200000
+    },
+    {
+     "week": 15,
+     "opp": "PIT",
+     "home": true,
+     "date": 1797786000000
+    },
+    {
+     "week": 16,
+     "opp": "IND",
+     "home": true,
+     "date": 1798390800000
+    },
+    {
+     "week": 17,
+     "opp": "MIA",
+     "home": true,
+     "date": 1798995600000
+    }
+   ]
+  },
+  "BUF": {
+   "name": "Bills",
+   "location": "Buffalo",
+   "bye": 5,
+   "games": [
+    {
+     "week": 1,
+     "opp": "LAR",
+     "home": false,
+     "date": 1789318800000
+    },
+    {
+     "week": 2,
+     "opp": "CAR",
+     "home": false,
+     "date": 1789923600000
+    },
+    {
+     "week": 3,
+     "opp": "MIA",
+     "home": true,
+     "date": 1790528400000
+    },
+    {
+     "week": 4,
+     "opp": "CIN",
+     "home": true,
+     "date": 1791133200000
+    },
+    {
+     "week": 6,
+     "opp": "HOU",
+     "home": false,
+     "date": 1792342800000
+    },
+    {
+     "week": 7,
+     "opp": "CHI",
+     "home": false,
+     "date": 1792947600000
+    },
+    {
+     "week": 8,
+     "opp": "LV",
+     "home": true,
+     "date": 1793552400000
+    },
+    {
+     "week": 9,
+     "opp": "NYJ",
+     "home": false,
+     "date": 1794157200000
+    },
+    {
+     "week": 10,
+     "opp": "PHI",
+     "home": true,
+     "date": 1794762000000
+    },
+    {
+     "week": 11,
+     "opp": "LAR",
+     "home": false,
+     "date": 1795366800000
+    },
+    {
+     "week": 12,
+     "opp": "LAC",
+     "home": false,
+     "date": 1795971600000
+    },
+    {
+     "week": 13,
+     "opp": "KC",
+     "home": true,
+     "date": 1796576400000
+    },
+    {
+     "week": 14,
+     "opp": "IND",
+     "home": false,
+     "date": 1797181200000
+    },
+    {
+     "week": 15,
+     "opp": "CLE",
+     "home": false,
+     "date": 1797786000000
+    },
+    {
+     "week": 16,
+     "opp": "LV",
+     "home": true,
+     "date": 1798390800000
+    },
+    {
+     "week": 17,
+     "opp": "DET",
+     "home": true,
+     "date": 1798995600000
+    }
+   ]
+  },
+  "CAR": {
+   "name": "Panthers",
+   "location": "Carolina",
+   "bye": 6,
+   "games": [
+    {
+     "week": 1,
+     "opp": "SF",
+     "home": true,
+     "date": 1789318800000
+    },
+    {
+     "week": 2,
+     "opp": "BUF",
+     "home": true,
+     "date": 1789923600000
+    },
+    {
+     "week": 3,
+     "opp": "CIN",
+     "home": true,
+     "date": 1790528400000
+    },
+    {
+     "week": 4,
+     "opp": "DAL",
+     "home": true,
+     "date": 1791133200000
+    },
+    {
+     "week": 5,
+     "opp": "NYG",
+     "home": true,
+     "date": 1791738000000
+    },
+    {
+     "week": 7,
+     "opp": "TEN",
+     "home": false,
+     "date": 1792947600000
+    },
+    {
+     "week": 8,
+     "opp": "ATL",
+     "home": true,
+     "date": 1793552400000
+    },
+    {
+     "week": 9,
+     "opp": "HOU",
+     "home": true,
+     "date": 1794157200000
+    },
+    {
+     "week": 10,
+     "opp": "LAR",
+     "home": true,
+     "date": 1794762000000
+    },
+    {
+     "week": 11,
+     "opp": "CIN",
+     "home": false,
+     "date": 1795366800000
+    },
+    {
+     "week": 12,
+     "opp": "KC",
+     "home": false,
+     "date": 1795971600000
+    },
+    {
+     "week": 13,
+     "opp": "NE",
+     "home": false,
+     "date": 1796576400000
+    },
+    {
+     "week": 15,
+     "opp": "IND",
+     "home": false,
+     "date": 1797786000000
+    },
+    {
+     "week": 16,
+     "opp": "HOU",
+     "home": false,
+     "date": 1798390800000
+    },
+    {
+     "week": 17,
+     "opp": "NYG",
+     "home": true,
+     "date": 1798995600000
+    }
+   ]
+  },
+  "CHI": {
+   "name": "Bears",
+   "location": "Chicago",
+   "bye": 13,
+   "games": [
+    {
+     "week": 1,
+     "opp": "NYG",
+     "home": false,
+     "date": 1789318800000
+    },
+    {
+     "week": 2,
+     "opp": "NO",
+     "home": false,
+     "date": 1789923600000
+    },
+    {
+     "week": 3,
+     "opp": "DET",
+     "home": true,
+     "date": 1790528400000
+    },
+    {
+     "week": 4,
+     "opp": "JAX",
+     "home": false,
+     "date": 1791133200000
+    },
+    {
+     "week": 5,
+     "opp": "ARI",
+     "home": true,
+     "date": 1791738000000
+    },
+    {
+     "week": 6,
+     "opp": "DET",
+     "home": false,
+     "date": 1792342800000
+    },
+    {
+     "week": 7,
+     "opp": "BUF",
+     "home": true,
+     "date": 1792947600000
+    },
+    {
+     "week": 8,
+     "opp": "TB",
+     "home": false,
+     "date": 1793552400000
+    },
+    {
+     "week": 9,
+     "opp": "MIA",
+     "home": true,
+     "date": 1794157200000
+    },
+    {
+     "week": 10,
+     "opp": "PIT",
+     "home": true,
+     "date": 1794762000000
+    },
+    {
+     "week": 11,
+     "opp": "LV",
+     "home": true,
+     "date": 1795366800000
+    },
+    {
+     "week": 12,
+     "opp": "DEN",
+     "home": true,
+     "date": 1795971600000
+    },
+    {
+     "week": 14,
+     "opp": "LV",
+     "home": true,
+     "date": 1797181200000
+    },
+    {
+     "week": 15,
+     "opp": "NYG",
+     "home": true,
+     "date": 1797786000000
+    },
+    {
+     "week": 16,
+     "opp": "DAL",
+     "home": false,
+     "date": 1798390800000
+    },
+    {
+     "week": 17,
+     "opp": "CIN",
+     "home": false,
+     "date": 1798995600000
+    }
+   ]
+  },
+  "CIN": {
+   "name": "Bengals",
+   "location": "Cincinnati",
+   "bye": 6,
+   "games": [
+    {
+     "week": 1,
+     "opp": "GB",
+     "home": false,
+     "date": 1789318800000
+    },
+    {
+     "week": 2,
+     "opp": "DAL",
+     "home": true,
+     "date": 1789923600000
+    },
+    {
+     "week": 3,
+     "opp": "CAR",
+     "home": false,
+     "date": 1790528400000
+    },
+    {
+     "week": 4,
+     "opp": "BUF",
+     "home": false,
+     "date": 1791133200000
+    },
+    {
+     "week": 5,
+     "opp": "MIA",
+     "home": true,
+     "date": 1791738000000
+    },
+    {
+     "week": 7,
+     "opp": "LAR",
+     "home": false,
+     "date": 1792947600000
+    },
+    {
+     "week": 8,
+     "opp": "MIN",
+     "home": false,
+     "date": 1793552400000
+    },
+    {
+     "week": 9,
+     "opp": "KC",
+     "home": true,
+     "date": 1794157200000
+    },
+    {
+     "week": 10,
+     "opp": "TB",
+     "home": true,
+     "date": 1794762000000
+    },
+    {
+     "week": 11,
+     "opp": "CAR",
+     "home": true,
+     "date": 1795366800000
+    },
+    {
+     "week": 12,
+     "opp": "GB",
+     "home": true,
+     "date": 1795971600000
+    },
+    {
+     "week": 13,
+     "opp": "NYJ",
+     "home": true,
+     "date": 1796576400000
+    },
+    {
+     "week": 14,
+     "opp": "LAC",
+     "home": false,
+     "date": 1797181200000
+    },
+    {
+     "week": 15,
+     "opp": "GB",
+     "home": false,
+     "date": 1797786000000
+    },
+    {
+     "week": 16,
+     "opp": "KC",
+     "home": true,
+     "date": 1798390800000
+    },
+    {
+     "week": 17,
+     "opp": "CHI",
+     "home": true,
+     "date": 1798995600000
+    }
+   ]
+  },
+  "CLE": {
+   "name": "Browns",
+   "location": "Cleveland",
+   "bye": 10,
+   "games": [
+    {
+     "week": 1,
+     "opp": "MIA",
+     "home": false,
+     "date": 1789318800000
+    },
+    {
+     "week": 2,
+     "opp": "PHI",
+     "home": false,
+     "date": 1789923600000
+    },
+    {
+     "week": 3,
+     "opp": "ARI",
+     "home": true,
+     "date": 1790528400000
+    },
+    {
+     "week": 4,
+     "opp": "LAR",
+     "home": false,
+     "date": 1791133200000
+    },
+    {
+     "week": 5,
+     "opp": "TB",
+     "home": false,
+     "date": 1791738000000
+    },
+    {
+     "week": 6,
+     "opp": "MIA",
+     "home": true,
+     "date": 1792342800000
+    },
+    {
+     "week": 7,
+     "opp": "JAX",
+     "home": true,
+     "date": 1792947600000
+    },
+    {
+     "week": 8,
+     "opp": "MIA",
+     "home": false,
+     "date": 1793552400000
+    },
+    {
+     "week": 9,
+     "opp": "BAL",
+     "home": true,
+     "date": 1794157200000
+    },
+    {
+     "week": 11,
+     "opp": "IND",
+     "home": false,
+     "date": 1795366800000
+    },
+    {
+     "week": 12,
+     "opp": "DAL",
+     "home": true,
+     "date": 1795971600000
+    },
+    {
+     "week": 13,
+     "opp": "TB",
+     "home": false,
+     "date": 1796576400000
+    },
+    {
+     "week": 14,
+     "opp": "KC",
+     "home": true,
+     "date": 1797181200000
+    },
+    {
+     "week": 15,
+     "opp": "BUF",
+     "home": true,
+     "date": 1797786000000
+    },
+    {
+     "week": 16,
+     "opp": "LAR",
+     "home": false,
+     "date": 1798390800000
+    },
+    {
+     "week": 17,
+     "opp": "TEN",
+     "home": false,
+     "date": 1798995600000
+    }
+   ]
+  },
+  "DAL": {
+   "name": "Cowboys",
+   "location": "Dallas",
+   "bye": 14,
+   "games": [
+    {
+     "week": 1,
+     "opp": "NO",
+     "home": true,
+     "date": 1789318800000
+    },
+    {
+     "week": 2,
+     "opp": "CIN",
+     "home": false,
+     "date": 1789923600000
+    },
+    {
+     "week": 3,
+     "opp": "SF",
+     "home": true,
+     "date": 1790528400000
+    },
+    {
+     "week": 4,
+     "opp": "CAR",
+     "home": false,
+     "date": 1791133200000
+    },
+    {
+     "week": 5,
+     "opp": "ATL",
+     "home": true,
+     "date": 1791738000000
+    },
+    {
+     "week": 6,
+     "opp": "BAL",
+     "home": true,
+     "date": 1792342800000
+    },
+    {
+     "week": 7,
+     "opp": "MIA",
+     "home": false,
+     "date": 1792947600000
+    },
+    {
+     "week": 8,
+     "opp": "JAX",
+     "home": true,
+     "date": 1793552400000
+    },
+    {
+     "week": 9,
+     "opp": "DEN",
+     "home": true,
+     "date": 1794157200000
+    },
+    {
+     "week": 10,
+     "opp": "DEN",
+     "home": false,
+     "date": 1794762000000
+    },
+    {
+     "week": 11,
+     "opp": "MIA",
+     "home": true,
+     "date": 1795366800000
+    },
+    {
+     "week": 12,
+     "opp": "CLE",
+     "home": false,
+     "date": 1795971600000
+    },
+    {
+     "week": 13,
+     "opp": "WSH",
+     "home": false,
+     "date": 1796576400000
+    },
+    {
+     "week": 15,
+     "opp": "LAC",
+     "home": false,
+     "date": 1797786000000
+    },
+    {
+     "week": 16,
+     "opp": "CHI",
+     "home": true,
+     "date": 1798390800000
+    },
+    {
+     "week": 17,
+     "opp": "TB",
+     "home": true,
+     "date": 1798995600000
+    }
+   ]
+  },
+  "DEN": {
+   "name": "Broncos",
+   "location": "Denver",
+   "bye": 5,
+   "games": [
+    {
+     "week": 1,
+     "opp": "IND",
+     "home": false,
+     "date": 1789318800000
+    },
+    {
+     "week": 2,
+     "opp": "NYG",
+     "home": true,
+     "date": 1789923600000
+    },
+    {
+     "week": 3,
+     "opp": "ATL",
+     "home": true,
+     "date": 1790528400000
+    },
+    {
+     "week": 4,
+     "opp": "SEA",
+     "home": true,
+     "date": 1791133200000
+    },
+    {
+     "week": 6,
+     "opp": "PIT",
+     "home": false,
+     "date": 1792342800000
+    },
+    {
+     "week": 7,
+     "opp": "NYJ",
+     "home": false,
+     "date": 1792947600000
+    },
+    {
+     "week": 8,
+     "opp": "ARI",
+     "home": true,
+     "date": 1793552400000
+    },
+    {
+     "week": 9,
+     "opp": "DAL",
+     "home": false,
+     "date": 1794157200000
+    },
+    {
+     "week": 10,
+     "opp": "DAL",
+     "home": true,
+     "date": 1794762000000
+    },
+    {
+     "week": 11,
+     "opp": "NE",
+     "home": false,
+     "date": 1795366800000
+    },
+    {
+     "week": 12,
+     "opp": "CHI",
+     "home": false,
+     "date": 1795971600000
+    },
+    {
+     "week": 13,
+     "opp": "LV",
+     "home": false,
+     "date": 1796576400000
+    },
+    {
+     "week": 14,
+     "opp": "WSH",
+     "home": false,
+     "date": 1797181200000
+    },
+    {
+     "week": 15,
+     "opp": "MIA",
+     "home": true,
+     "date": 1797786000000
+    },
+    {
+     "week": 16,
+     "opp": "DET",
+     "home": true,
+     "date": 1798390800000
+    },
+    {
+     "week": 17,
+     "opp": "MIN",
+     "home": false,
+     "date": 1798995600000
+    }
+   ]
+  },
+  "DET": {
+   "name": "Lions",
+   "location": "Detroit",
+   "bye": 13,
+   "games": [
+    {
+     "week": 1,
+     "opp": "MIN",
+     "home": true,
+     "date": 1789318800000
+    },
+    {
+     "week": 2,
+     "opp": "KC",
+     "home": true,
+     "date": 1789923600000
+    },
+    {
+     "week": 3,
+     "opp": "CHI",
+     "home": false,
+     "date": 1790528400000
+    },
+    {
+     "week": 4,
+     "opp": "GB",
+     "home": true,
+     "date": 1791133200000
+    },
+    {
+     "week": 5,
+     "opp": "GB",
+     "home": false,
+     "date": 1791738000000
+    },
+    {
+     "week": 6,
+     "opp": "CHI",
+     "home": true,
+     "date": 1792342800000
+    },
+    {
+     "week": 7,
+     "opp": "PHI",
+     "home": true,
+     "date": 1792947600000
+    },
+    {
+     "week": 8,
+     "opp": "PIT",
+     "home": false,
+     "date": 1793552400000
+    },
+    {
+     "week": 9,
+     "opp": "MIN",
+     "home": false,
+     "date": 1794157200000
+    },
+    {
+     "week": 10,
+     "opp": "KC",
+     "home": false,
+     "date": 1794762000000
+    },
+    {
+     "week": 12,
+     "opp": "ATL",
+     "home": true,
+     "date": 1795971600000
+    },
+    {
+     "week": 14,
+     "opp": "NE",
+     "home": true,
+     "date": 1797181200000
+    },
+    {
+     "week": 15,
+     "opp": "LV",
+     "home": false,
+     "date": 1797786000000
+    },
+    {
+     "week": 16,
+     "opp": "DEN",
+     "home": false,
+     "date": 1798390800000
+    },
+    {
+     "week": 17,
+     "opp": "BUF",
+     "home": false,
+     "date": 1798995600000
+    }
+   ]
+  },
+  "GB": {
+   "name": "Packers",
+   "location": "Green Bay",
+   "bye": 8,
+   "games": [
+    {
+     "week": 1,
+     "opp": "CIN",
+     "home": true,
+     "date": 1789318800000
+    },
+    {
+     "week": 2,
+     "opp": "SEA",
+     "home": false,
+     "date": 1789923600000
+    },
+    {
+     "week": 3,
+     "opp": "IND",
+     "home": false,
+     "date": 1790528400000
+    },
+    {
+     "week": 4,
+     "opp": "DET",
+     "home": false,
+     "date": 1791133200000
+    },
+    {
+     "week": 5,
+     "opp": "DET",
+     "home": true,
+     "date": 1791738000000
+    },
+    {
+     "week": 6,
+     "opp": "NE",
+     "home": false,
+     "date": 1792342800000
+    },
+    {
+     "week": 7,
+     "opp": "TB",
+     "home": true,
+     "date": 1792947600000
+    },
+    {
+     "week": 9,
+     "opp": "SF",
+     "home": false,
+     "date": 1794157200000
+    },
+    {
+     "week": 10,
+     "opp": "MIA",
+     "home": false,
+     "date": 1794762000000
+    },
+    {
+     "week": 11,
+     "opp": "NO",
+     "home": true,
+     "date": 1795366800000
+    },
+    {
+     "week": 12,
+     "opp": "CIN",
+     "home": false,
+     "date": 1795971600000
+    },
+    {
+     "week": 13,
+     "opp": "BAL",
+     "home": false,
+     "date": 1796576400000
+    },
+    {
+     "week": 14,
+     "opp": "HOU",
+     "home": true,
+     "date": 1797181200000
+    },
+    {
+     "week": 15,
+     "opp": "CIN",
+     "home": true,
+     "date": 1797786000000
+    },
+    {
+     "week": 16,
+     "opp": "JAX",
+     "home": true,
+     "date": 1798390800000
+    },
+    {
+     "week": 17,
+     "opp": "ARI",
+     "home": false,
+     "date": 1798995600000
+    }
+   ]
+  },
+  "HOU": {
+   "name": "Texans",
+   "location": "Houston",
+   "bye": 5,
+   "games": [
+    {
+     "week": 1,
+     "opp": "WSH",
+     "home": true,
+     "date": 1789318800000
+    },
+    {
+     "week": 2,
+     "opp": "ARI",
+     "home": false,
+     "date": 1789923600000
+    },
+    {
+     "week": 3,
+     "opp": "LAC",
+     "home": false,
+     "date": 1790528400000
+    },
+    {
+     "week": 4,
+     "opp": "PHI",
+     "home": true,
+     "date": 1791133200000
+    },
+    {
+     "week": 6,
+     "opp": "BUF",
+     "home": true,
+     "date": 1792342800000
+    },
+    {
+     "week": 7,
+     "opp": "NO",
+     "home": true,
+     "date": 1792947600000
+    },
+    {
+     "week": 8,
+     "opp": "LAR",
+     "home": true,
+     "date": 1793552400000
+    },
+    {
+     "week": 9,
+     "opp": "CAR",
+     "home": false,
+     "date": 1794157200000
+    },
+    {
+     "week": 10,
+     "opp": "BAL",
+     "home": false,
+     "date": 1794762000000
+    },
+    {
+     "week": 11,
+     "opp": "ATL",
+     "home": true,
+     "date": 1795366800000
+    },
+    {
+     "week": 12,
+     "opp": "BAL",
+     "home": true,
+     "date": 1795971600000
+    },
+    {
+     "week": 13,
+     "opp": "PIT",
+     "home": false,
+     "date": 1796576400000
+    },
+    {
+     "week": 14,
+     "opp": "GB",
+     "home": false,
+     "date": 1797181200000
+    },
+    {
+     "week": 15,
+     "opp": "ARI",
+     "home": true,
+     "date": 1797786000000
+    },
+    {
+     "week": 16,
+     "opp": "CAR",
+     "home": true,
+     "date": 1798390800000
+    },
+    {
+     "week": 17,
+     "opp": "NO",
+     "home": true,
+     "date": 1798995600000
+    }
+   ]
+  },
+  "IND": {
+   "name": "Colts",
+   "location": "Indianapolis",
+   "bye": 6,
+   "games": [
+    {
+     "week": 1,
+     "opp": "DEN",
+     "home": true,
+     "date": 1789318800000
+    },
+    {
+     "week": 2,
+     "opp": "PIT",
+     "home": true,
+     "date": 1789923600000
+    },
+    {
+     "week": 3,
+     "opp": "GB",
+     "home": true,
+     "date": 1790528400000
+    },
+    {
+     "week": 4,
+     "opp": "NO",
+     "home": false,
+     "date": 1791133200000
+    },
+    {
+     "week": 5,
+     "opp": "SF",
+     "home": false,
+     "date": 1791738000000
+    },
+    {
+     "week": 7,
+     "opp": "BAL",
+     "home": true,
+     "date": 1792947600000
+    },
+    {
+     "week": 8,
+     "opp": "SF",
+     "home": false,
+     "date": 1793552400000
+    },
+    {
+     "week": 9,
+     "opp": "ATL",
+     "home": false,
+     "date": 1794157200000
+    },
+    {
+     "week": 10,
+     "opp": "SEA",
+     "home": false,
+     "date": 1794762000000
+    },
+    {
+     "week": 11,
+     "opp": "CLE",
+     "home": true,
+     "date": 1795366800000
+    },
+    {
+     "week": 12,
+     "opp": "WSH",
+     "home": true,
+     "date": 1795971600000
+    },
+    {
+     "week": 13,
+     "opp": "NO",
+     "home": false,
+     "date": 1796576400000
+    },
+    {
+     "week": 14,
+     "opp": "BUF",
+     "home": true,
+     "date": 1797181200000
+    },
+    {
+     "week": 15,
+     "opp": "CAR",
+     "home": true,
+     "date": 1797786000000
+    },
+    {
+     "week": 16,
+     "opp": "BAL",
+     "home": false,
+     "date": 1798390800000
+    },
+    {
+     "week": 17,
+     "opp": "NE",
+     "home": true,
+     "date": 1798995600000
+    }
+   ]
+  },
+  "JAX": {
+   "name": "Jaguars",
+   "location": "Jacksonville",
+   "bye": 11,
+   "games": [
+    {
+     "week": 1,
+     "opp": "PHI",
+     "home": true,
+     "date": 1789318800000
+    },
+    {
+     "week": 2,
+     "opp": "NE",
+     "home": false,
+     "date": 1789923600000
+    },
+    {
+     "week": 3,
+     "opp": "PHI",
+     "home": true,
+     "date": 1790528400000
+    },
+    {
+     "week": 4,
+     "opp": "CHI",
+     "home": true,
+     "date": 1791133200000
+    },
+    {
+     "week": 5,
+     "opp": "NO",
+     "home": false,
+     "date": 1791738000000
+    },
+    {
+     "week": 6,
+     "opp": "TEN",
+     "home": true,
+     "date": 1792342800000
+    },
+    {
+     "week": 7,
+     "opp": "CLE",
+     "home": false,
+     "date": 1792947600000
+    },
+    {
+     "week": 8,
+     "opp": "DAL",
+     "home": false,
+     "date": 1793552400000
+    },
+    {
+     "week": 9,
+     "opp": "LAC",
+     "home": true,
+     "date": 1794157200000
+    },
+    {
+     "week": 10,
+     "opp": "LV",
+     "home": true,
+     "date": 1794762000000
+    },
+    {
+     "week": 12,
+     "opp": "TB",
+     "home": false,
+     "date": 1795971600000
+    },
+    {
+     "week": 13,
+     "opp": "ARI",
+     "home": false,
+     "date": 1796576400000
+    },
+    {
+     "week": 14,
+     "opp": "TEN",
+     "home": false,
+     "date": 1797181200000
+    },
+    {
+     "week": 15,
+     "opp": "ATL",
+     "home": true,
+     "date": 1797786000000
+    },
+    {
+     "week": 16,
+     "opp": "GB",
+     "home": false,
+     "date": 1798390800000
+    },
+    {
+     "week": 17,
+     "opp": "NYJ",
+     "home": false,
+     "date": 1798995600000
+    }
+   ]
+  },
+  "KC": {
+   "name": "Chiefs",
+   "location": "Kansas City",
+   "bye": 11,
+   "games": [
+    {
+     "week": 1,
+     "opp": "PIT",
+     "home": true,
+     "date": 1789318800000
+    },
+    {
+     "week": 2,
+     "opp": "DET",
+     "home": false,
+     "date": 1789923600000
+    },
+    {
+     "week": 3,
+     "opp": "NO",
+     "home": false,
+     "date": 1790528400000
+    },
+    {
+     "week": 4,
+     "opp": "BAL",
+     "home": false,
+     "date": 1791133200000
+    },
+    {
+     "week": 5,
+     "opp": "PHI",
+     "home": true,
+     "date": 1791738000000
+    },
+    {
+     "week": 6,
+     "opp": "WSH",
+     "home": false,
+     "date": 1792342800000
+    },
+    {
+     "week": 7,
+     "opp": "SF",
+     "home": false,
+     "date": 1792947600000
+    },
+    {
+     "week": 8,
+     "opp": "BAL",
+     "home": true,
+     "date": 1793552400000
+    },
+    {
+     "week": 9,
+     "opp": "CIN",
+     "home": false,
+     "date": 1794157200000
+    },
+    {
+     "week": 10,
+     "opp": "DET",
+     "home": true,
+     "date": 1794762000000
+    },
+    {
+     "week": 12,
+     "opp": "CAR",
+     "home": true,
+     "date": 1795971600000
+    },
+    {
+     "week": 13,
+     "opp": "BUF",
+     "home": false,
+     "date": 1796576400000
+    },
+    {
+     "week": 14,
+     "opp": "CLE",
+     "home": false,
+     "date": 1797181200000
+    },
+    {
+     "week": 15,
+     "opp": "NYJ",
+     "home": true,
+     "date": 1797786000000
+    },
+    {
+     "week": 16,
+     "opp": "CIN",
+     "home": false,
+     "date": 1798390800000
+    },
+    {
+     "week": 17,
+     "opp": "LAC",
+     "home": true,
+     "date": 1798995600000
+    }
+   ]
+  },
+  "LV": {
+   "name": "Raiders",
+   "location": "Las Vegas",
+   "bye": 6,
+   "games": [
+    {
+     "week": 1,
+     "opp": "ATL",
+     "home": false,
+     "date": 1789318800000
+    },
+    {
+     "week": 2,
+     "opp": "TEN",
+     "home": true,
+     "date": 1789923600000
+    },
+    {
+     "week": 3,
+     "opp": "NYJ",
+     "home": true,
+     "date": 1790528400000
+    },
+    {
+     "week": 4,
+     "opp": "MIN",
+     "home": true,
+     "date": 1791133200000
+    },
+    {
+     "week": 5,
+     "opp": "MIN",
+     "home": false,
+     "date": 1791738000000
+    },
+    {
+     "week": 8,
+     "opp": "BUF",
+     "home": false,
+     "date": 1793552400000
+    },
+    {
+     "week": 9,
+     "opp": "TEN",
+     "home": true,
+     "date": 1794157200000
+    },
+    {
+     "week": 10,
+     "opp": "JAX",
+     "home": false,
+     "date": 1794762000000
+    },
+    {
+     "week": 11,
+     "opp": "CHI",
+     "home": false,
+     "date": 1795366800000
+    },
+    {
+     "week": 12,
+     "opp": "NE",
+     "home": true,
+     "date": 1795971600000
+    },
+    {
+     "week": 13,
+     "opp": "DEN",
+     "home": true,
+     "date": 1796576400000
+    },
+    {
+     "week": 14,
+     "opp": "CHI",
+     "home": false,
+     "date": 1797181200000
+    },
+    {
+     "week": 15,
+     "opp": "DET",
+     "home": true,
+     "date": 1797786000000
+    },
+    {
+     "week": 16,
+     "opp": "BUF",
+     "home": false,
+     "date": 1798390800000
+    },
+    {
+     "week": 17,
+     "opp": "ATL",
+     "home": false,
+     "date": 1798995600000
+    }
+   ]
+  },
+  "LAC": {
+   "name": "Chargers",
+   "location": "Los Angeles",
+   "bye": 8,
+   "games": [
+    {
+     "week": 1,
+     "opp": "BAL",
+     "home": true,
+     "date": 1789318800000
+    },
+    {
+     "week": 2,
+     "opp": "MIN",
+     "home": true,
+     "date": 1789923600000
+    },
+    {
+     "week": 3,
+     "opp": "HOU",
+     "home": true,
+     "date": 1790528400000
+    },
+    {
+     "week": 4,
+     "opp": "TEN",
+     "home": true,
+     "date": 1791133200000
+    },
+    {
+     "week": 5,
+     "opp": "SEA",
+     "home": true,
+     "date": 1791738000000
+    },
+    {
+     "week": 6,
+     "opp": "NO",
+     "home": false,
+     "date": 1792342800000
+    },
+    {
+     "week": 7,
+     "opp": "PIT",
+     "home": true,
+     "date": 1792947600000
+    },
+    {
+     "week": 9,
+     "opp": "JAX",
+     "home": false,
+     "date": 1794157200000
+    },
+    {
+     "week": 10,
+     "opp": "NO",
+     "home": true,
+     "date": 1794762000000
+    },
+    {
+     "week": 11,
+     "opp": "PIT",
+     "home": false,
+     "date": 1795366800000
+    },
+    {
+     "week": 12,
+     "opp": "BUF",
+     "home": true,
+     "date": 1795971600000
+    },
+    {
+     "week": 13,
+     "opp": "SEA",
+     "home": false,
+     "date": 1796576400000
+    },
+    {
+     "week": 14,
+     "opp": "CIN",
+     "home": true,
+     "date": 1797181200000
+    },
+    {
+     "week": 15,
+     "opp": "DAL",
+     "home": true,
+     "date": 1797786000000
+    },
+    {
+     "week": 16,
+     "opp": "TB",
+     "home": true,
+     "date": 1798390800000
+    },
+    {
+     "week": 17,
+     "opp": "KC",
+     "home": false,
+     "date": 1798995600000
+    }
+   ]
+  },
+  "LAR": {
+   "name": "Rams",
+   "location": "Los Angeles",
+   "bye": 6,
+   "games": [
+    {
+     "week": 1,
+     "opp": "BUF",
+     "home": true,
+     "date": 1789318800000
+    },
+    {
+     "week": 2,
+     "opp": "BAL",
+     "home": true,
+     "date": 1789923600000
+    },
+    {
+     "week": 3,
+     "opp": "WSH",
+     "home": true,
+     "date": 1790528400000
+    },
+    {
+     "week": 4,
+     "opp": "CLE",
+     "home": true,
+     "date": 1791133200000
+    },
+    {
+     "week": 5,
+     "opp": "BAL",
+     "home": true,
+     "date": 1791738000000
+    },
+    {
+     "week": 7,
+     "opp": "CIN",
+     "home": true,
+     "date": 1792947600000
+    },
+    {
+     "week": 8,
+     "opp": "HOU",
+     "home": false,
+     "date": 1793552400000
+    },
+    {
+     "week": 9,
+     "opp": "PIT",
+     "home": true,
+     "date": 1794157200000
+    },
+    {
+     "week": 10,
+     "opp": "CAR",
+     "home": false,
+     "date": 1794762000000
+    },
+    {
+     "week": 11,
+     "opp": "BUF",
+     "home": true,
+     "date": 1795366800000
+    },
+    {
+     "week": 12,
+     "opp": "ARI",
+     "home": true,
+     "date": 1795971600000
+    },
+    {
+     "week": 13,
+     "opp": "MIN",
+     "home": false,
+     "date": 1796576400000
+    },
+    {
+     "week": 14,
+     "opp": "TB",
+     "home": false,
+     "date": 1797181200000
+    },
+    {
+     "week": 15,
+     "opp": "WSH",
+     "home": true,
+     "date": 1797786000000
+    },
+    {
+     "week": 16,
+     "opp": "CLE",
+     "home": true,
+     "date": 1798390800000
+    },
+    {
+     "week": 17,
+     "opp": "PIT",
+     "home": false,
+     "date": 1798995600000
+    }
+   ]
+  },
+  "MIA": {
+   "name": "Dolphins",
+   "location": "Miami",
+   "bye": 13,
+   "games": [
+    {
+     "week": 1,
+     "opp": "CLE",
+     "home": true,
+     "date": 1789318800000
+    },
+    {
+     "week": 2,
+     "opp": "SF",
+     "home": false,
+     "date": 1789923600000
+    },
+    {
+     "week": 3,
+     "opp": "BUF",
+     "home": false,
+     "date": 1790528400000
+    },
+    {
+     "week": 4,
+     "opp": "NE",
+     "home": true,
+     "date": 1791133200000
+    },
+    {
+     "week": 5,
+     "opp": "CIN",
+     "home": false,
+     "date": 1791738000000
+    },
+    {
+     "week": 6,
+     "opp": "CLE",
+     "home": false,
+     "date": 1792342800000
+    },
+    {
+     "week": 7,
+     "opp": "DAL",
+     "home": true,
+     "date": 1792947600000
+    },
+    {
+     "week": 8,
+     "opp": "CLE",
+     "home": true,
+     "date": 1793552400000
+    },
+    {
+     "week": 9,
+     "opp": "CHI",
+     "home": false,
+     "date": 1794157200000
+    },
+    {
+     "week": 10,
+     "opp": "GB",
+     "home": true,
+     "date": 1794762000000
+    },
+    {
+     "week": 11,
+     "opp": "DAL",
+     "home": false,
+     "date": 1795366800000
+    },
+    {
+     "week": 12,
+     "opp": "NYG",
+     "home": false,
+     "date": 1795971600000
+    },
+    {
+     "week": 14,
+     "opp": "NYJ",
+     "home": true,
+     "date": 1797181200000
+    },
+    {
+     "week": 15,
+     "opp": "DEN",
+     "home": false,
+     "date": 1797786000000
+    },
+    {
+     "week": 16,
+     "opp": "SEA",
+     "home": false,
+     "date": 1798390800000
+    },
+    {
+     "week": 17,
+     "opp": "BAL",
+     "home": false,
+     "date": 1798995600000
+    }
+   ]
+  },
+  "MIN": {
+   "name": "Vikings",
+   "location": "Minnesota",
+   "bye": 11,
+   "games": [
+    {
+     "week": 1,
+     "opp": "DET",
+     "home": false,
+     "date": 1789318800000
+    },
+    {
+     "week": 2,
+     "opp": "LAC",
+     "home": false,
+     "date": 1789923600000
+    },
+    {
+     "week": 3,
+     "opp": "NYG",
+     "home": true,
+     "date": 1790528400000
+    },
+    {
+     "week": 4,
+     "opp": "LV",
+     "home": false,
+     "date": 1791133200000
+    },
+    {
+     "week": 5,
+     "opp": "LV",
+     "home": true,
+     "date": 1791738000000
+    },
+    {
+     "week": 6,
+     "opp": "TB",
+     "home": false,
+     "date": 1792342800000
+    },
+    {
+     "week": 7,
+     "opp": "ARI",
+     "home": true,
+     "date": 1792947600000
+    },
+    {
+     "week": 8,
+     "opp": "CIN",
+     "home": true,
+     "date": 1793552400000
+    },
+    {
+     "week": 9,
+     "opp": "DET",
+     "home": true,
+     "date": 1794157200000
+    },
+    {
+     "week": 10,
+     "opp": "WSH",
+     "home": false,
+     "date": 1794762000000
+    },
+    {
+     "week": 12,
+     "opp": "NYJ",
+     "home": false,
+     "date": 1795971600000
+    },
+    {
+     "week": 13,
+     "opp": "LAR",
+     "home": true,
+     "date": 1796576400000
+    },
+    {
+     "week": 14,
+     "opp": "NYG",
+     "home": false,
+     "date": 1797181200000
+    },
+    {
+     "week": 15,
+     "opp": "TB",
+     "home": false,
+     "date": 1797786000000
+    },
+    {
+     "week": 16,
+     "opp": "NYJ",
+     "home": false,
+     "date": 1798390800000
+    },
+    {
+     "week": 17,
+     "opp": "DEN",
+     "home": true,
+     "date": 1798995600000
+    }
+   ]
+  },
+  "NE": {
+   "name": "Patriots",
+   "location": "New England",
+   "bye": 5,
+   "games": [
+    {
+     "week": 1,
+     "opp": "ARI",
+     "home": false,
+     "date": 1789318800000
+    },
+    {
+     "week": 2,
+     "opp": "JAX",
+     "home": true,
+     "date": 1789923600000
+    },
+    {
+     "week": 3,
+     "opp": "TB",
+     "home": false,
+     "date": 1790528400000
+    },
+    {
+     "week": 4,
+     "opp": "MIA",
+     "home": false,
+     "date": 1791133200000
+    },
+    {
+     "week": 6,
+     "opp": "GB",
+     "home": true,
+     "date": 1792342800000
+    },
+    {
+     "week": 7,
+     "opp": "NYG",
+     "home": false,
+     "date": 1792947600000
+    },
+    {
+     "week": 8,
+     "opp": "NYG",
+     "home": false,
+     "date": 1793552400000
+    },
+    {
+     "week": 9,
+     "opp": "ARI",
+     "home": false,
+     "date": 1794157200000
+    },
+    {
+     "week": 10,
+     "opp": "NYG",
+     "home": false,
+     "date": 1794762000000
+    },
+    {
+     "week": 11,
+     "opp": "DEN",
+     "home": true,
+     "date": 1795366800000
+    },
+    {
+     "week": 12,
+     "opp": "LV",
+     "home": false,
+     "date": 1795971600000
+    },
+    {
+     "week": 13,
+     "opp": "CAR",
+     "home": true,
+     "date": 1796576400000
+    },
+    {
+     "week": 14,
+     "opp": "DET",
+     "home": false,
+     "date": 1797181200000
+    },
+    {
+     "week": 15,
+     "opp": "TEN",
+     "home": false,
+     "date": 1797786000000
+    },
+    {
+     "week": 16,
+     "opp": "NYG",
+     "home": true,
+     "date": 1798390800000
+    },
+    {
+     "week": 17,
+     "opp": "IND",
+     "home": false,
+     "date": 1798995600000
+    }
+   ]
+  },
+  "NO": {
+   "name": "Saints",
+   "location": "New Orleans",
+   "bye": 14,
+   "games": [
+    {
+     "week": 1,
+     "opp": "DAL",
+     "home": false,
+     "date": 1789318800000
+    },
+    {
+     "week": 2,
+     "opp": "CHI",
+     "home": true,
+     "date": 1789923600000
+    },
+    {
+     "week": 3,
+     "opp": "KC",
+     "home": true,
+     "date": 1790528400000
+    },
+    {
+     "week": 4,
+     "opp": "IND",
+     "home": true,
+     "date": 1791133200000
+    },
+    {
+     "week": 5,
+     "opp": "JAX",
+     "home": true,
+     "date": 1791738000000
+    },
+    {
+     "week": 6,
+     "opp": "LAC",
+     "home": true,
+     "date": 1792342800000
+    },
+    {
+     "week": 7,
+     "opp": "HOU",
+     "home": false,
+     "date": 1792947600000
+    },
+    {
+     "week": 8,
+     "opp": "SEA",
+     "home": false,
+     "date": 1793552400000
+    },
+    {
+     "week": 9,
+     "opp": "WSH",
+     "home": true,
+     "date": 1794157200000
+    },
+    {
+     "week": 10,
+     "opp": "LAC",
+     "home": false,
+     "date": 1794762000000
+    },
+    {
+     "week": 11,
+     "opp": "GB",
+     "home": false,
+     "date": 1795366800000
+    },
+    {
+     "week": 12,
+     "opp": "TEN",
+     "home": true,
+     "date": 1795971600000
+    },
+    {
+     "week": 13,
+     "opp": "IND",
+     "home": true,
+     "date": 1796576400000
+    },
+    {
+     "week": 15,
+     "opp": "SEA",
+     "home": true,
+     "date": 1797786000000
+    },
+    {
+     "week": 16,
+     "opp": "WSH",
+     "home": false,
+     "date": 1798390800000
+    },
+    {
+     "week": 17,
+     "opp": "HOU",
+     "home": false,
+     "date": 1798995600000
+    }
+   ]
+  },
+  "NYG": {
+   "name": "Giants",
+   "location": "New York",
+   "bye": 6,
+   "games": [
+    {
+     "week": 1,
+     "opp": "CHI",
+     "home": true,
+     "date": 1789318800000
+    },
+    {
+     "week": 2,
+     "opp": "DEN",
+     "home": false,
+     "date": 1789923600000
+    },
+    {
+     "week": 3,
+     "opp": "MIN",
+     "home": false,
+     "date": 1790528400000
+    },
+    {
+     "week": 4,
+     "opp": "WSH",
+     "home": false,
+     "date": 1791133200000
+    },
+    {
+     "week": 5,
+     "opp": "CAR",
+     "home": false,
+     "date": 1791738000000
+    },
+    {
+     "week": 7,
+     "opp": "NE",
+     "home": true,
+     "date": 1792947600000
+    },
+    {
+     "week": 8,
+     "opp": "NE",
+     "home": true,
+     "date": 1793552400000
+    },
+    {
+     "week": 9,
+     "opp": "TB",
+     "home": true,
+     "date": 1794157200000
+    },
+    {
+     "week": 10,
+     "opp": "NE",
+     "home": true,
+     "date": 1794762000000
+    },
+    {
+     "week": 11,
+     "opp": "SF",
+     "home": false,
+     "date": 1795366800000
+    },
+    {
+     "week": 12,
+     "opp": "MIA",
+     "home": true,
+     "date": 1795971600000
+    },
+    {
+     "week": 13,
+     "opp": "ATL",
+     "home": true,
+     "date": 1796576400000
+    },
+    {
+     "week": 14,
+     "opp": "MIN",
+     "home": true,
+     "date": 1797181200000
+    },
+    {
+     "week": 15,
+     "opp": "CHI",
+     "home": false,
+     "date": 1797786000000
+    },
+    {
+     "week": 16,
+     "opp": "NE",
+     "home": false,
+     "date": 1798390800000
+    },
+    {
+     "week": 17,
+     "opp": "CAR",
+     "home": false,
+     "date": 1798995600000
+    }
+   ]
+  },
+  "NYJ": {
+   "name": "Jets",
+   "location": "New York",
+   "bye": 8,
+   "games": [
+    {
+     "week": 1,
+     "opp": "TB",
+     "home": true,
+     "date": 1789318800000
+    },
+    {
+     "week": 2,
+     "opp": "TB",
+     "home": false,
+     "date": 1789923600000
+    },
+    {
+     "week": 3,
+     "opp": "LV",
+     "home": false,
+     "date": 1790528400000
+    },
+    {
+     "week": 4,
+     "opp": "ARI",
+     "home": false,
+     "date": 1791133200000
+    },
+    {
+     "week": 5,
+     "opp": "WSH",
+     "home": false,
+     "date": 1791738000000
+    },
+    {
+     "week": 6,
+     "opp": "SEA",
+     "home": false,
+     "date": 1792342800000
+    },
+    {
+     "week": 7,
+     "opp": "DEN",
+     "home": true,
+     "date": 1792947600000
+    },
+    {
+     "week": 9,
+     "opp": "BUF",
+     "home": true,
+     "date": 1794157200000
+    },
+    {
+     "week": 10,
+     "opp": "ATL",
+     "home": true,
+     "date": 1794762000000
+    },
+    {
+     "week": 11,
+     "opp": "SEA",
+     "home": true,
+     "date": 1795366800000
+    },
+    {
+     "week": 12,
+     "opp": "MIN",
+     "home": true,
+     "date": 1795971600000
+    },
+    {
+     "week": 13,
+     "opp": "CIN",
+     "home": false,
+     "date": 1796576400000
+    },
+    {
+     "week": 14,
+     "opp": "MIA",
+     "home": false,
+     "date": 1797181200000
+    },
+    {
+     "week": 15,
+     "opp": "KC",
+     "home": false,
+     "date": 1797786000000
+    },
+    {
+     "week": 16,
+     "opp": "MIN",
+     "home": true,
+     "date": 1798390800000
+    },
+    {
+     "week": 17,
+     "opp": "JAX",
+     "home": true,
+     "date": 1798995600000
+    }
+   ]
+  },
+  "PHI": {
+   "name": "Eagles",
+   "location": "Philadelphia",
+   "bye": 14,
+   "games": [
+    {
+     "week": 1,
+     "opp": "JAX",
+     "home": false,
+     "date": 1789318800000
+    },
+    {
+     "week": 2,
+     "opp": "CLE",
+     "home": true,
+     "date": 1789923600000
+    },
+    {
+     "week": 3,
+     "opp": "JAX",
+     "home": false,
+     "date": 1790528400000
+    },
+    {
+     "week": 4,
+     "opp": "HOU",
+     "home": false,
+     "date": 1791133200000
+    },
+    {
+     "week": 5,
+     "opp": "KC",
+     "home": false,
+     "date": 1791738000000
+    },
+    {
+     "week": 6,
+     "opp": "ATL",
+     "home": false,
+     "date": 1792342800000
+    },
+    {
+     "week": 7,
+     "opp": "DET",
+     "home": false,
+     "date": 1792947600000
+    },
+    {
+     "week": 8,
+     "opp": "TEN",
+     "home": false,
+     "date": 1793552400000
+    },
+    {
+     "week": 9,
+     "opp": "SEA",
+     "home": true,
+     "date": 1794157200000
+    },
+    {
+     "week": 10,
+     "opp": "BUF",
+     "home": false,
+     "date": 1794762000000
+    },
+    {
+     "week": 11,
+     "opp": "WSH",
+     "home": true,
+     "date": 1795366800000
+    },
+    {
+     "week": 12,
+     "opp": "SEA",
+     "home": true,
+     "date": 1795971600000
+    },
+    {
+     "week": 15,
+     "opp": "SF",
+     "home": false,
+     "date": 1797786000000
+    },
+    {
+     "week": 16,
+     "opp": "ATL",
+     "home": true,
+     "date": 1798390800000
+    },
+    {
+     "week": 17,
+     "opp": "SEA",
+     "home": true,
+     "date": 1798995600000
+    }
+   ]
+  },
+  "PIT": {
+   "name": "Steelers",
+   "location": "Pittsburgh",
+   "bye": 5,
+   "games": [
+    {
+     "week": 1,
+     "opp": "KC",
+     "home": false,
+     "date": 1789318800000
+    },
+    {
+     "week": 2,
+     "opp": "IND",
+     "home": false,
+     "date": 1789923600000
+    },
+    {
+     "week": 3,
+     "opp": "BAL",
+     "home": true,
+     "date": 1790528400000
+    },
+    {
+     "week": 4,
+     "opp": "ATL",
+     "home": false,
+     "date": 1791133200000
+    },
+    {
+     "week": 6,
+     "opp": "DEN",
+     "home": true,
+     "date": 1792342800000
+    },
+    {
+     "week": 7,
+     "opp": "LAC",
+     "home": false,
+     "date": 1792947600000
+    },
+    {
+     "week": 8,
+     "opp": "DET",
+     "home": true,
+     "date": 1793552400000
+    },
+    {
+     "week": 9,
+     "opp": "LAR",
+     "home": false,
+     "date": 1794157200000
+    },
+    {
+     "week": 10,
+     "opp": "CHI",
+     "home": false,
+     "date": 1794762000000
+    },
+    {
+     "week": 11,
+     "opp": "LAC",
+     "home": true,
+     "date": 1795366800000
+    },
+    {
+     "week": 12,
+     "opp": "SF",
+     "home": false,
+     "date": 1795971600000
+    },
+    {
+     "week": 13,
+     "opp": "HOU",
+     "home": true,
+     "date": 1796576400000
+    },
+    {
+     "week": 14,
+     "opp": "ATL",
+     "home": true,
+     "date": 1797181200000
+    },
+    {
+     "week": 15,
+     "opp": "BAL",
+     "home": false,
+     "date": 1797786000000
+    },
+    {
+     "week": 16,
+     "opp": "SF",
+     "home": true,
+     "date": 1798390800000
+    },
+    {
+     "week": 17,
+     "opp": "LAR",
+     "home": true,
+     "date": 1798995600000
+    }
+   ]
+  },
+  "SF": {
+   "name": "49ers",
+   "location": "San Francisco",
+   "bye": 14,
+   "games": [
+    {
+     "week": 1,
+     "opp": "CAR",
+     "home": false,
+     "date": 1789318800000
+    },
+    {
+     "week": 2,
+     "opp": "MIA",
+     "home": true,
+     "date": 1789923600000
+    },
+    {
+     "week": 3,
+     "opp": "DAL",
+     "home": false,
+     "date": 1790528400000
+    },
+    {
+     "week": 4,
+     "opp": "TB",
+     "home": true,
+     "date": 1791133200000
+    },
+    {
+     "week": 5,
+     "opp": "IND",
+     "home": true,
+     "date": 1791738000000
+    },
+    {
+     "week": 6,
+     "opp": "ARI",
+     "home": false,
+     "date": 1792342800000
+    },
+    {
+     "week": 7,
+     "opp": "KC",
+     "home": true,
+     "date": 1792947600000
+    },
+    {
+     "week": 8,
+     "opp": "IND",
+     "home": true,
+     "date": 1793552400000
+    },
+    {
+     "week": 9,
+     "opp": "GB",
+     "home": true,
+     "date": 1794157200000
+    },
+    {
+     "week": 10,
+     "opp": "TEN",
+     "home": true,
+     "date": 1794762000000
+    },
+    {
+     "week": 11,
+     "opp": "NYG",
+     "home": true,
+     "date": 1795366800000
+    },
+    {
+     "week": 12,
+     "opp": "PIT",
+     "home": true,
+     "date": 1795971600000
+    },
+    {
+     "week": 13,
+     "opp": "TEN",
+     "home": true,
+     "date": 1796576400000
+    },
+    {
+     "week": 15,
+     "opp": "PHI",
+     "home": true,
+     "date": 1797786000000
+    },
+    {
+     "week": 16,
+     "opp": "PIT",
+     "home": false,
+     "date": 1798390800000
+    },
+    {
+     "week": 17,
+     "opp": "WSH",
+     "home": false,
+     "date": 1798995600000
+    }
+   ]
+  },
+  "SEA": {
+   "name": "Seahawks",
+   "location": "Seattle",
+   "bye": 14,
+   "games": [
+    {
+     "week": 1,
+     "opp": "TEN",
+     "home": false,
+     "date": 1789318800000
+    },
+    {
+     "week": 2,
+     "opp": "GB",
+     "home": true,
+     "date": 1789923600000
+    },
+    {
+     "week": 3,
+     "opp": "TEN",
+     "home": false,
+     "date": 1790528400000
+    },
+    {
+     "week": 4,
+     "opp": "DEN",
+     "home": false,
+     "date": 1791133200000
+    },
+    {
+     "week": 5,
+     "opp": "LAC",
+     "home": false,
+     "date": 1791738000000
+    },
+    {
+     "week": 6,
+     "opp": "NYJ",
+     "home": true,
+     "date": 1792342800000
+    },
+    {
+     "week": 7,
+     "opp": "WSH",
+     "home": false,
+     "date": 1792947600000
+    },
+    {
+     "week": 8,
+     "opp": "NO",
+     "home": true,
+     "date": 1793552400000
+    },
+    {
+     "week": 9,
+     "opp": "PHI",
+     "home": false,
+     "date": 1794157200000
+    },
+    {
+     "week": 10,
+     "opp": "IND",
+     "home": true,
+     "date": 1794762000000
+    },
+    {
+     "week": 11,
+     "opp": "NYJ",
+     "home": false,
+     "date": 1795366800000
+    },
+    {
+     "week": 12,
+     "opp": "PHI",
+     "home": false,
+     "date": 1795971600000
+    },
+    {
+     "week": 13,
+     "opp": "LAC",
+     "home": true,
+     "date": 1796576400000
+    },
+    {
+     "week": 15,
+     "opp": "NO",
+     "home": false,
+     "date": 1797786000000
+    },
+    {
+     "week": 16,
+     "opp": "MIA",
+     "home": true,
+     "date": 1798390800000
+    },
+    {
+     "week": 17,
+     "opp": "PHI",
+     "home": false,
+     "date": 1798995600000
+    }
+   ]
+  },
+  "TB": {
+   "name": "Buccaneers",
+   "location": "Tampa Bay",
+   "bye": 11,
+   "games": [
+    {
+     "week": 1,
+     "opp": "NYJ",
+     "home": false,
+     "date": 1789318800000
+    },
+    {
+     "week": 2,
+     "opp": "NYJ",
+     "home": true,
+     "date": 1789923600000
+    },
+    {
+     "week": 3,
+     "opp": "NE",
+     "home": true,
+     "date": 1790528400000
+    },
+    {
+     "week": 4,
+     "opp": "SF",
+     "home": false,
+     "date": 1791133200000
+    },
+    {
+     "week": 5,
+     "opp": "CLE",
+     "home": true,
+     "date": 1791738000000
+    },
+    {
+     "week": 6,
+     "opp": "MIN",
+     "home": true,
+     "date": 1792342800000
+    },
+    {
+     "week": 7,
+     "opp": "GB",
+     "home": false,
+     "date": 1792947600000
+    },
+    {
+     "week": 8,
+     "opp": "CHI",
+     "home": true,
+     "date": 1793552400000
+    },
+    {
+     "week": 9,
+     "opp": "NYG",
+     "home": false,
+     "date": 1794157200000
+    },
+    {
+     "week": 10,
+     "opp": "CIN",
+     "home": false,
+     "date": 1794762000000
+    },
+    {
+     "week": 12,
+     "opp": "JAX",
+     "home": true,
+     "date": 1795971600000
+    },
+    {
+     "week": 13,
+     "opp": "CLE",
+     "home": true,
+     "date": 1796576400000
+    },
+    {
+     "week": 14,
+     "opp": "LAR",
+     "home": true,
+     "date": 1797181200000
+    },
+    {
+     "week": 15,
+     "opp": "MIN",
+     "home": true,
+     "date": 1797786000000
+    },
+    {
+     "week": 16,
+     "opp": "LAC",
+     "home": false,
+     "date": 1798390800000
+    },
+    {
+     "week": 17,
+     "opp": "DAL",
+     "home": false,
+     "date": 1798995600000
+    }
+   ]
+  },
+  "TEN": {
+   "name": "Titans",
+   "location": "Tennessee",
+   "bye": 5,
+   "games": [
+    {
+     "week": 1,
+     "opp": "SEA",
+     "home": true,
+     "date": 1789318800000
+    },
+    {
+     "week": 2,
+     "opp": "LV",
+     "home": false,
+     "date": 1789923600000
+    },
+    {
+     "week": 3,
+     "opp": "SEA",
+     "home": true,
+     "date": 1790528400000
+    },
+    {
+     "week": 4,
+     "opp": "LAC",
+     "home": false,
+     "date": 1791133200000
+    },
+    {
+     "week": 6,
+     "opp": "JAX",
+     "home": false,
+     "date": 1792342800000
+    },
+    {
+     "week": 7,
+     "opp": "CAR",
+     "home": true,
+     "date": 1792947600000
+    },
+    {
+     "week": 8,
+     "opp": "PHI",
+     "home": true,
+     "date": 1793552400000
+    },
+    {
+     "week": 9,
+     "opp": "LV",
+     "home": false,
+     "date": 1794157200000
+    },
+    {
+     "week": 10,
+     "opp": "SF",
+     "home": false,
+     "date": 1794762000000
+    },
+    {
+     "week": 11,
+     "opp": "ARI",
+     "home": false,
+     "date": 1795366800000
+    },
+    {
+     "week": 12,
+     "opp": "NO",
+     "home": false,
+     "date": 1795971600000
+    },
+    {
+     "week": 13,
+     "opp": "SF",
+     "home": false,
+     "date": 1796576400000
+    },
+    {
+     "week": 14,
+     "opp": "JAX",
+     "home": true,
+     "date": 1797181200000
+    },
+    {
+     "week": 15,
+     "opp": "NE",
+     "home": true,
+     "date": 1797786000000
+    },
+    {
+     "week": 16,
+     "opp": "ARI",
+     "home": false,
+     "date": 1798390800000
+    },
+    {
+     "week": 17,
+     "opp": "CLE",
+     "home": true,
+     "date": 1798995600000
+    }
+   ]
+  },
+  "WSH": {
+   "name": "Commanders",
+   "location": "Washington",
+   "bye": 8,
+   "games": [
+    {
+     "week": 1,
+     "opp": "HOU",
+     "home": false,
+     "date": 1789318800000
+    },
+    {
+     "week": 2,
+     "opp": "ATL",
+     "home": false,
+     "date": 1789923600000
+    },
+    {
+     "week": 3,
+     "opp": "LAR",
+     "home": false,
+     "date": 1790528400000
+    },
+    {
+     "week": 4,
+     "opp": "NYG",
+     "home": true,
+     "date": 1791133200000
+    },
+    {
+     "week": 5,
+     "opp": "NYJ",
+     "home": true,
+     "date": 1791738000000
+    },
+    {
+     "week": 6,
+     "opp": "KC",
+     "home": true,
+     "date": 1792342800000
+    },
+    {
+     "week": 7,
+     "opp": "SEA",
+     "home": true,
+     "date": 1792947600000
+    },
+    {
+     "week": 9,
+     "opp": "NO",
+     "home": false,
+     "date": 1794157200000
+    },
+    {
+     "week": 10,
+     "opp": "MIN",
+     "home": true,
+     "date": 1794762000000
+    },
+    {
+     "week": 11,
+     "opp": "PHI",
+     "home": false,
+     "date": 1795366800000
+    },
+    {
+     "week": 12,
+     "opp": "IND",
+     "home": false,
+     "date": 1795971600000
+    },
+    {
+     "week": 13,
+     "opp": "DAL",
+     "home": true,
+     "date": 1796576400000
+    },
+    {
+     "week": 14,
+     "opp": "DEN",
+     "home": true,
+     "date": 1797181200000
+    },
+    {
+     "week": 15,
+     "opp": "LAR",
+     "home": false,
+     "date": 1797786000000
+    },
+    {
+     "week": 16,
+     "opp": "NO",
+     "home": true,
+     "date": 1798390800000
+    },
+    {
+     "week": 17,
+     "opp": "SF",
+     "home": true,
+     "date": 1798995600000
+    }
+   ]
+  }
+ },
+ "news": [
+  {
+   "title": "Sample headline 1 (design preview only)",
+   "link": null,
+   "image": null,
+   "source": "Sample",
+   "time": 1796840383334
+  },
+  {
+   "title": "Sample headline 2 (design preview only)",
+   "link": null,
+   "image": null,
+   "source": "Sample",
+   "time": 1796836783334
+  },
+  {
+   "title": "Sample headline 3 (design preview only)",
+   "link": null,
+   "image": null,
+   "source": "Sample",
+   "time": 1796833183334
+  },
+  {
+   "title": "Sample headline 4 (design preview only)",
+   "link": null,
+   "image": null,
+   "source": "Sample",
+   "time": 1796829583334
+  }
+ ],
+ "notifications": []
+}

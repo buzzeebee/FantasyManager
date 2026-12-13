@@ -1,0 +1,13 @@
+# Built files and Microsoft's WebView2 SDK files (see the README for where to get them)
+FantasyAssistant.exe
+*.dll
+dist/
+
+# Created while the app updates itself
+update-staging/
+update-staging.zip
+previous-version/
+
+# Local tooling
+.claude/
+skills-lock.json
